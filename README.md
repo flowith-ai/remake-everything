@@ -54,7 +54,7 @@ No setup on your machine? [Run it on Flowith](docs/run-on-flowith.md): a Codex c
 | --- | --- |
 | `ingest clip.mp4 --out work/ref --start S --end E` | Trims one shot, keeps the frame rate, hashes it, writes numbered stills and a contact sheet |
 | `diff ref.mp4 remake.mp4 --out work/diff` | Per-frame SSIM and an edge overlay: red is the original, cyan the remake, white where they agree |
-| `compare --ref ref.mp4 --remake remake.mp4 --out cmp.mp4` | The comparison film. `--aspect 4:5 / 9:16 / 1:1 / 16:9`, `--layout wipe`, `--pass clay.mp4@3@1`, `--end-card` |
+| `compare --ref ref.mp4 --remake remake.mp4 --out cmp.mp4` | The comparison film. `--aspect 4:5 / 9:16 / 1:1 / 16:9`, `--layout wipe`, `--pass clay.mp4@3@1`, `--end-card` / `--no-end-card` (a short credit card is added by default) |
 | `sheet video.mp4 --every 12` | Numbered contact sheet of any video |
 | `new 004 my-shot` · `validate` · `gallery` | Start a remake folder, check it, rebuild this page |
 

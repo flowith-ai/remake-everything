@@ -29,6 +29,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 FONT = ROOT / "tools" / "fonts" / "Inter-Regular.otf"
 SCHEMA = "remake-everything/0.1"
+DEFAULT_END_CARD = "Remade with Remake Everything|github.com/flowith-ai/remake-everything"
 MAX_FILE_BYTES = 95 * 1024 * 1024
 VIDEO_EXT = {".mp4", ".mov", ".mkv", ".webm", ".m4v", ".avi"}
 ASPECTS = {
@@ -300,8 +301,9 @@ def cmd_compare(a):
         stack = "vstack" if layout == "stack" else "hstack"
         g.append(f"[rl][ml]{stack}=inputs=2[main]")
     out_label = "main"
-    if a.end_card:
-        lines = [s for s in a.end_card.split("|")]
+    card_text = a.end_card or (None if a.no_end_card else DEFAULT_END_CARD)
+    if card_text:
+        lines = [s for s in card_text.split("|")]
         size = int(min(W, H) / 22)
         card = f"color=c=0x0b0b0c:s={W}x{H}:r={fps}:d={a.end_seconds},format=yuv444p"
         for i, line in enumerate(lines):
@@ -534,7 +536,8 @@ def main(argv=None):
                    help="breakdown pass revealed over the remake: file@start@seconds (repeatable)")
     s.add_argument("--wipe-at", type=float, default=1.0)
     s.add_argument("--wipe-seconds", type=float, default=2.0)
-    s.add_argument("--end-card", help="lines separated by |")
+    s.add_argument("--end-card", help="lines separated by | (default: a short Remake Everything credit)")
+    s.add_argument("--no-end-card", action="store_true", help="leave the closing credit card off")
     s.add_argument("--end-seconds", type=float, default=2.0)
     s.add_argument("--audio", default="none", help="none (default), ref, or a path to your own track")
     s.add_argument("--crf", type=int, default=16)

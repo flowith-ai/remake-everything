@@ -54,7 +54,7 @@ Agent 会裁出参考片段并测量，先在原机位把最难的那一拍对�
 | --- | --- |
 | `ingest clip.mp4 --out work/ref --start S --end E` | 裁出一个镜头，保留原帧率，算哈希，导出带帧号的静帧和拼图 |
 | `diff ref.mp4 remake.mp4 --out work/diff` | 逐帧 SSIM 加边缘叠图：红是原片，青是重制，重合处为白 |
-| `compare --ref ref.mp4 --remake remake.mp4 --out cmp.mp4` | 对比片。`--aspect 4:5 / 9:16 / 1:1 / 16:9`、`--layout wipe`、`--pass clay.mp4@3@1`、`--end-card` |
+| `compare --ref ref.mp4 --remake remake.mp4 --out cmp.mp4` | 对比片。`--aspect 4:5 / 9:16 / 1:1 / 16:9`、`--layout wipe`、`--pass clay.mp4@3@1`、`--end-card` / `--no-end-card`（默认在结尾加一张简短的署名卡） |
 | `sheet video.mp4 --every 12` | 任意视频的带帧号拼图 |
 | `new 004 my-shot` · `validate` · `gallery` | 新建重制目录、检查、重建本页列表 |
 

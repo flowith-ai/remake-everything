@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- `compare` now closes with a short credit card by default ("Remade with Remake Everything" and the repository address). Pass `--end-card "a|b"` for your own text or `--no-end-card` to leave it off.
+
 ## 0.1.0 · 2026-12-13
 
 - The skill, the Remake Pack format v0.1, and `tools/remake.py` with `ingest`, `diff`, `compare`, `sheet`, `new`, `validate` and `gallery`.
