@@ -1,0 +1,63 @@
+{
+  "schema": "remake-everything/0.1",
+  "id": "000",
+  "slug": "rebuilding-1984",
+  "status": "released",
+  "title": {
+    "en": "1984 · the commercial, rebuilt",
+    "zh": "《1984》广告 · 整支重建"
+  },
+  "hook": {
+    "en": "A minute of cinema taken apart: orbit a face, move the light, see a running stride as a cloud of points.",
+    "zh": "把一分钟的电影拆开：绕着人脸转、挪动灯光、把奔跑的步伐看成一团点云。"
+  },
+  "source": {
+    "work": "Apple’s 1984 commercial (1984)",
+    "kind": "film",
+    "owner": "Apple",
+    "shot": "The full 1,527-frame commercial",
+    "timecode": { "start": "00:00:00.000", "end": "00:01:01.080" },
+    "rights": "third-party",
+    "referenceInRepo": false,
+    "fps": "25/1",
+    "frames": 1527,
+    "width": 0,
+    "height": 0,
+    "sha256": ""
+  },
+  "conversion": {
+    "kind": "faithful",
+    "also": ["style"],
+    "note": {
+      "en": "The same cameras render as wireframe, clay, lit geometry and point clouds; a WebGL viewer lets you orbit the faces and relight them.",
+      "zh": "同一组机位可以渲染成线框、白模、光照几何和点云；WebGL 查看器里能绕着人脸转、重新打光。"
+    }
+  },
+  "engines": ["cpp", "web"],
+  "models": [],
+  "outputs": {
+    "remake": "https://github.com/flowith-ai/rebuilding-1984#render-a-shot",
+    "compare": "https://github.com/flowith-ai/rebuilding-1984/raw/main/docs/media/hero.webp",
+    "breakdown": "https://github.com/flowith-ai/rebuilding-1984/raw/main/docs/media/passes.webp",
+    "play": "https://github.com/flowith-ai/rebuilding-1984#quick-start",
+    "scene": "https://github.com/flowith-ai/rebuilding-1984#quick-start",
+    "template": ""
+  },
+  "evidence": {
+    "ssimMean": null,
+    "observed": ["camera framing per shot", "timing of 24 editorial chapters"],
+    "fitted": ["two portrait heads (pose tracks per frame)", "runner depth fused with a body model", "audience rows as deformable surfaces"],
+    "inferred": ["hidden surfaces", "the procedural stage between fitted views"]
+  },
+  "links": {
+    "flowith": "https://flowith.io/community/rebuilding-1984-an-independent-3d-study-of-a-min?utm_source=github&utm_medium=readme&utm_campaign=remake-everything&utm_content=000",
+    "x": "",
+    "release": "https://github.com/flowith-ai/rebuilding-1984"
+  },
+  "credits": [{ "name": "Derek Nee", "role": "director", "url": "https://github.com/flowith-ai/rebuilding-1984" }],
+  "license": {
+    "code": "MIT",
+    "renders": "See the source repository",
+    "thirdParty": "No film or soundtrack included. The full renders need your own copy of the commercial."
+  }
+}

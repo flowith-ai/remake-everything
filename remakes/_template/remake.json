@@ -1,0 +1,61 @@
+{
+  "schema": "remake-everything/0.1",
+  "id": "000",
+  "slug": "template",
+  "status": "planned",
+  "title": {
+    "en": "Film title · the shot",
+    "zh": "片名 · 哪个镜头"
+  },
+  "hook": {
+    "en": "One line a stranger would stop for.",
+    "zh": "陌生人看了会停下来的一句话。"
+  },
+  "source": {
+    "work": "Film, anime or game title (year)",
+    "kind": "film",
+    "owner": "Rights holder",
+    "shot": "Which shot, in words",
+    "timecode": { "start": "00:00:00.000", "end": "00:00:00.000" },
+    "rights": "third-party",
+    "referenceInRepo": false,
+    "fps": "24000/1001",
+    "frames": 0,
+    "width": 0,
+    "height": 0,
+    "sha256": ""
+  },
+  "conversion": {
+    "kind": "faithful",
+    "also": [],
+    "note": {
+      "en": "What happens after the shot-for-shot part.",
+      "zh": "逐帧复刻之后发生什么。"
+    }
+  },
+  "engines": ["blender"],
+  "models": [
+    { "name": "GPT-6.3 Astra", "via": "Codex on Flowith", "effort": "xhigh" }
+  ],
+  "outputs": {
+    "remake": "",
+    "compare": "",
+    "breakdown": "",
+    "play": "",
+    "scene": "",
+    "template": ""
+  },
+  "evidence": {
+    "ssimMean": null,
+    "observed": [],
+    "fitted": [],
+    "inferred": []
+  },
+  "links": { "flowith": "", "x": "", "release": "" },
+  "credits": [],
+  "license": {
+    "code": "MIT",
+    "renders": "CC-BY-4.0",
+    "thirdParty": "Not included and not licensed. Bring your own copy of the reference."
+  }
+}
