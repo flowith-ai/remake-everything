@@ -1,0 +1,90 @@
+{
+  "schema": "remake-everything/0.1",
+  "id": "017",
+  "slug": "hiroshige-sudden-shower",
+  "status": "in-review",
+  "title": {
+    "en": "Hiroshige's Sudden Shower over Shin-Ōhashi · walked into the rain",
+    "zh": "广重《大桥安宅骤雨》· 走进那场雨"
+  },
+  "hook": {
+    "en": "The 1857 print Van Gogh copied. The rain starts falling for real, the travellers hurry on, and the camera steps onto the bridge with them.",
+    "zh": "梵高临摹过的那张 1857 年浮世绘。雨真的落下来，行人赶路，镜头跟着他们走上桥。"
+  },
+  "source": {
+    "work": "Sudden Shower over Shin-Ōhashi Bridge and Atake (Utagawa Hiroshige, 1857)",
+    "kind": "archive",
+    "owner": "Public domain (Library of Congress)",
+    "shot": "The whole print",
+    "timecode": {
+      "start": "00:00:00.000",
+      "end": "00:00:00.000"
+    },
+    "rights": "public-domain",
+    "referenceInRepo": false,
+    "fps": "24/1",
+    "frames": 1,
+    "width": 3432,
+    "height": 5200,
+    "sha256": ""
+  },
+  "conversion": {
+    "kind": "2d-to-3d",
+    "also": [
+      "leave-frame"
+    ],
+    "note": {
+      "en": "17,900 rain strokes fall in a 3D volume, the travellers walk, ripples spread, and the camera comes down to the deck among them before pulling back to the print. The opening and closing registration come from the print itself.",
+      "zh": "17,900 道雨线在 3D 空间里落下，行人走动，河面起涟漪，镜头降到桥面从行人中间穿过，再拉回原画。首尾的重合来自原画本身。"
+    }
+  },
+  "engines": [
+    "blender"
+  ],
+  "models": [
+    {
+      "name": "GPT-6.3 Astra",
+      "via": "Codex on Flowith",
+      "effort": "max"
+    }
+  ],
+  "outputs": {
+    "remake": "",
+    "compare": "",
+    "breakdown": "",
+    "play": "",
+    "scene": "",
+    "template": "",
+    "preview": "media/preview.mp4",
+    "poster": "media/poster.jpg"
+  },
+  "evidence": {
+    "ssimMean": null,
+    "observed": [
+      "the bridge curve, piles and braces, the travellers, umbrellas and raft"
+    ],
+    "fitted": [
+      "both rail curves fitted to the scan"
+    ],
+    "inferred": [
+      "the far bank, the travellers' gait and the view from the deck"
+    ]
+  },
+  "links": {
+    "flowith": "",
+    "x": "",
+    "release": ""
+  },
+  "credits": [
+    {
+      "name": "Utagawa Hiroshige",
+      "role": "Sudden Shower over Shin-Ōhashi Bridge and Atake (1857), Library of Congress LC-DIG-jpd-02950, public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Hiroshige,_Sudden_shower_over_Shin-%C5%8Chashi_bridge_and_Atake,_1857.jpg"
+    }
+  ],
+  "license": {
+    "code": "MIT",
+    "renders": "CC-BY-4.0",
+    "thirdParty": "The print is public domain; its scan supplies the paper, sky and water."
+  }
+}
