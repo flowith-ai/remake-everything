@@ -5,6 +5,7 @@
 - `site` builds the gallery website for GitHub Pages: a comparison wall in English and Chinese, with each remake's playable scene copied in.
 - Issue forms: suggest the next shot, or claim a shot you are remaking.
 - `remake.json` outputs can carry a `preview` web clip and a `poster` still.
+- `source.rights` accepts `cc-by-sa`; renders derived from share-alike footage keep that licence.
 - New conversion kind `leave-frame`: the camera leaves the original position after the match.
 - README opens with a comparison wall and three buttons: the gallery, the skill, and Flowith.
 - Remakes #001 NASA Crew Dragon docking, #011 A Trip to the Moon and #012 The Great Wave (in review).

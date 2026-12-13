@@ -24,7 +24,7 @@ Large media (finished films, comparison films, 4K masters) go in a GitHub releas
 | `id`, `slug` | three-digit number and kebab name; the folder is `<id>-<slug>` |
 | `status` | `planned`, `in-production`, `in-review`, `released` |
 | `title`, `hook` | `{ "en", "zh" }`; the hook is one line a stranger would stop for |
-| `source` | `work`, `kind` (`film`, `anime`, `game`, `open-movie`, `archive`, `original`), `owner`, `shot`, `timecode`, `rights` (`third-party`, `cc-by`, `cc0`, `public-domain`, `own`), `referenceInRepo`, and the frame facts of the trimmed reference: `fps` (rational), `frames`, `width`, `height`, `sha256` |
+| `source` | `work`, `kind` (`film`, `anime`, `game`, `open-movie`, `archive`, `original`), `owner`, `shot`, `timecode`, `rights` (`third-party`, `cc-by`, `cc-by-sa`, `cc0`, `public-domain`, `own`), `referenceInRepo`, and the frame facts of the trimmed reference: `fps` (rational), `frames`, `width`, `height`, `sha256` |
 | `conversion` | `kind` is one of `faithful`, `leave-frame`, `2d-to-3d`, `3d-to-2d`, `film-to-game`, `game-to-film`, `combo`, `style`; `also` lists extra kinds; `note` says what happens after the shot-for-shot part |
 | `engines` | any of `blender`, `cpp`, `web` |
 | `models` | which model did what, through which tool, at which effort |

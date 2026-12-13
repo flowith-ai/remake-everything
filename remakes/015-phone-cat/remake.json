@@ -1,0 +1,95 @@
+{
+  "schema": "remake-everything/0.1",
+  "id": "015",
+  "slug": "phone-cat",
+  "status": "in-review",
+  "title": {
+    "en": "Anyone's phone clip · a cat in its bed",
+    "zh": "谁手机里的一段都行 · 窝里的猫"
+  },
+  "hook": {
+    "en": "No famous film needed: six seconds of a handheld cat video, rebuilt in 3D from the video itself, frozen, turned and peeled to clay and wire.",
+    "zh": "不用名片子：一段 6 秒的手持猫视频，用视频本身重建成 3D，冻住、转一点角度、剥成白模和线框。"
+  },
+  "source": {
+    "work": "Housecat Grooming Itself (Thebombzen, 2016)",
+    "kind": "original",
+    "owner": "Thebombzen (CC BY-SA 4.0)",
+    "shot": "A tabby cat in a round bed turns to the camera and licks its lips (seconds 2–8)",
+    "timecode": {
+      "start": "00:00:02.000",
+      "end": "00:00:08.000"
+    },
+    "rights": "cc-by-sa",
+    "referenceInRepo": false,
+    "fps": "30/1",
+    "frames": 180,
+    "width": 1920,
+    "height": 1080,
+    "sha256": ""
+  },
+  "conversion": {
+    "kind": "faithful",
+    "also": [
+      "leave-frame"
+    ],
+    "note": {
+      "en": "Depth per frame and the handheld camera path are estimated from the clip itself. Time freezes on frame 88, the camera turns about 9° and rises, and the cat peels to a white sculpture and a wire grid. A wider turn would show stretching behind the cheek, so it stops short.",
+      "zh": "每帧深度和手持相机轨迹都从视频本身估出来。时间冻在第 88 帧，镜头转约 9° 并抬高，猫剥成白色雕塑和线框。转得再大脸颊后面会露拉伸，所以停在这里。"
+    }
+  },
+  "engines": [
+    "web"
+  ],
+  "models": [
+    {
+      "name": "GPT-6.3 Astra",
+      "via": "Codex on Flowith",
+      "effort": "max"
+    },
+    {
+      "name": "Depth Anything V2 Small",
+      "via": "CPU",
+      "effort": "per-frame depth"
+    }
+  ],
+  "outputs": {
+    "remake": "",
+    "compare": "",
+    "breakdown": "",
+    "play": "",
+    "scene": "",
+    "template": "",
+    "preview": "media/preview.mp4",
+    "poster": "media/poster.jpg"
+  },
+  "evidence": {
+    "ssimMean": 0.9893,
+    "observed": [
+      "the handheld path, the lick and eye reflections"
+    ],
+    "fitted": [
+      "camera pose per frame from optical flow; depth per frame"
+    ],
+    "inferred": [
+      "the back of the head and the bed behind the chin"
+    ]
+  },
+  "links": {
+    "flowith": "",
+    "x": "",
+    "release": ""
+  },
+  "credits": [
+    {
+      "name": "Thebombzen",
+      "role": "\"Housecat Grooming Itself\", CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Housecat_Grooming_Itself.webm"
+    }
+  ],
+  "license": {
+    "code": "MIT",
+    "renders": "CC-BY-SA-4.0",
+    "thirdParty": "The clip is CC BY-SA 4.0 by Thebombzen; renders derived from it are CC BY-SA 4.0. The clip is not stored here."
+  }
+}

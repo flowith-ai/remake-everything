@@ -359,7 +359,7 @@ REQUIRED = {
     "source": dict, "conversion": dict, "engines": list, "outputs": dict, "license": dict,
 }
 STATUS = {"planned", "in-production", "in-review", "released"}
-RIGHTS = {"third-party", "cc-by", "cc0", "public-domain", "own"}
+RIGHTS = {"third-party", "cc-by", "cc-by-sa", "cc0", "public-domain", "own"}
 CONVERSIONS = {"faithful", "leave-frame", "2d-to-3d", "3d-to-2d", "film-to-game", "game-to-film", "combo", "style"}
 
 
