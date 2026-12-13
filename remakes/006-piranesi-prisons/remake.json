@@ -1,0 +1,90 @@
+{
+  "schema": "remake-everything/0.1",
+  "id": "006",
+  "slug": "piranesi-prisons",
+  "status": "in-review",
+  "title": {
+    "en": "Piranesi's Imaginary Prisons · flown through",
+    "zh": "皮拉内西《监狱幻想》· 飞进不可能的建筑"
+  },
+  "hook": {
+    "en": "A 1761 etching of impossible stairs and bridges, rebuilt in 3D on top of the print. Then the camera flies through it, and it stays an etching all the way in.",
+    "zh": "1761 年一张画满不可能楼梯和吊桥的蚀刻版画，用 3D 重建到和原画重合。然后镜头飞进去，一路都还是版画的排线。"
+  },
+  "source": {
+    "work": "The Drawbridge, Carceri d'invenzione VII (Giovanni Battista Piranesi, 1761)",
+    "kind": "archive",
+    "owner": "Public domain (Rijksmuseum)",
+    "shot": "The whole etching",
+    "timecode": {
+      "start": "00:00:00.000",
+      "end": "00:00:00.000"
+    },
+    "rights": "public-domain",
+    "referenceInRepo": false,
+    "fps": "24/1",
+    "frames": 1,
+    "width": 3570,
+    "height": 4760,
+    "sha256": ""
+  },
+  "conversion": {
+    "kind": "2d-to-3d",
+    "also": [
+      "leave-frame"
+    ],
+    "note": {
+      "en": "From the registered print the camera passes between the raised bridge leaves, climbs the stair into the vaults, and returns. Hatching, paper and hard shadows carry through the flight.",
+      "zh": "从和原画重合的机位出发，镜头从吊起的桥板之间穿过去，顺楼梯爬进拱顶，再回来。排线、纸色、硬阴影一路保持。"
+    }
+  },
+  "engines": [
+    "blender"
+  ],
+  "models": [
+    {
+      "name": "GPT-6.3 Astra",
+      "via": "Codex on Flowith",
+      "effort": "max"
+    }
+  ],
+  "outputs": {
+    "remake": "",
+    "compare": "",
+    "breakdown": "",
+    "play": "",
+    "scene": "",
+    "template": "",
+    "preview": "media/preview.mp4",
+    "poster": "media/poster.jpg"
+  },
+  "evidence": {
+    "ssimMean": null,
+    "observed": [
+      "the bridge leaves, crossing cables, stairs, drum tower and lantern"
+    ],
+    "fitted": [
+      "the registered opening frame (mean difference about 1.6/255)"
+    ],
+    "inferred": [
+      "the stair landings and inner vaults the etching only partly shows"
+    ]
+  },
+  "links": {
+    "flowith": "",
+    "x": "",
+    "release": ""
+  },
+  "credits": [
+    {
+      "name": "Giovanni Battista Piranesi",
+      "role": "The Drawbridge, Carceri d'invenzione plate VII (1761), Rijksmuseum RP-P-1966-394, public domain",
+      "url": "https://www.rijksmuseum.nl/en/collection/RP-P-1966-394"
+    }
+  ],
+  "license": {
+    "code": "MIT",
+    "renders": "CC-BY-4.0",
+    "thirdParty": "The etching is public domain; its scan is used as texture in the remake."
+  }
+}
