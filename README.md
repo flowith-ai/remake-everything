@@ -6,7 +6,7 @@ Give your coding agent a clip from a film, an anime or a game. It rebuilds the s
 
 <sub>**English** · [简体中文](README.zh-CN.md)</sub>
 
-<p align="center"><img src="docs/media/wall.webp" alt="Originals above, 3D remakes below: The Great Wave, A Trip to the Moon, NASA Crew Dragon docking" width="100%"></p>
+<p align="center"><img src="docs/media/wall.webp" alt="Originals above, 3D remakes below: The Great Wave, A Trip to the Moon, Comet NEOWISE, Piranesi's Prisons, A Thousand Li of Rivers and Mountains, NASA Crew Dragon docking" width="100%"></p>
 
 <p align="center"><b><a href="https://flowith-ai.github.io/remake-everything/">▶ See the gallery</a></b> · <b><a href="#remake-a-shot-with-your-agent">Install the skill</a></b> · <b><a href="https://flowith.io/?utm_source=github&utm_medium=readme&utm_campaign=remake-everything&utm_content=hero">Remake yours on Flowith</a></b></p>
 

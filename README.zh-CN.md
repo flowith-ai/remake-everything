@@ -6,7 +6,7 @@
 
 <sub>[English](README.md) · **简体中文**</sub>
 
-<p align="center"><img src="docs/media/wall.webp" alt="上面原作，下面 3D 重制：神奈川冲浪里、月球旅行记、NASA 龙飞船对接" width="100%"></p>
+<p align="center"><img src="docs/media/wall.webp" alt="上面原作，下面 3D 重制：神奈川冲浪里、月球旅行记、NEOWISE 彗星、皮拉内西《监狱幻想》、千里江山图、NASA 龙飞船对接" width="100%"></p>
 
 <p align="center"><b><a href="https://flowith-ai.github.io/remake-everything/zh.html">▶ 看画廊</a></b> · <b><a href="#让你的-agent-重制一个镜头">装 Skill</a></b> · <b><a href="https://flowith.io/?utm_source=github&utm_medium=readme&utm_campaign=remake-everything&utm_content=hero_zh">在 Flowith 上重制你的</a></b></p>
 
