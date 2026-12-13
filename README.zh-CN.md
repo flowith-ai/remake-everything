@@ -20,6 +20,7 @@
 | 004 | [好奇号在 Dingo Gap · 飞过火星沙丘](remakes/004-mars-dunes) | Curiosity's view of the dune at Dingo Gap (NASA PIA17944, 2014) | 2D → 3D + 离开原机位 | 审核中 |
 | 005 | [Big Buck Bunny · 伸懒腰，然后变成水墨](remakes/005-big-buck-bunny-ink) | Big Buck Bunny (Blender Foundation, 2008) | 3D → 2D + 换风格 | 审核中 |
 | 006 | [皮拉内西《监狱幻想》· 飞进不可能的建筑](remakes/006-piranesi-prisons) | The Drawbridge, Carceri d'invenzione VII (Giovanni Battista Piranesi, 1761) | 2D → 3D + 离开原机位 | 审核中 |
+| 008 | [一滴牛奶的皇冠 · 0.15 秒，冻住，绕一圈](remakes/008-milk-crown) | Milk crown HighSpeedPhoto (Phonon.b, 2019) | 离开原机位 + 逐帧复刻 | 审核中 |
 | 009 | [芳年《玉兔 孙悟空》· 绕到孙悟空侧面](remakes/009-yoshitoshi-son-goku) | Jade Rabbit: Sun Wukong (Tsukioka Yoshitoshi, 1889) | 2D → 3D + 离开原机位 | 审核中 |
 | 010 | [NEOWISE 彗星 · 从湖边飞过去](remakes/010-neowise-comet) | Comet NEOWISE over Lake Mead (NPS photo, 2020) | 2D → 3D + 离开原机位 | 审核中 |
 | 011 | [《月球旅行记》（1902）· 火箭扎进月亮眼睛](remakes/011-melies-moon) | A Trip to the Moon (Georges Méliès, 1902) | 逐帧复刻 + 离开原机位 | 审核中 |

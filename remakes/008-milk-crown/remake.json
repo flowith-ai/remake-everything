@@ -1,0 +1,89 @@
+{
+  "schema": "remake-everything/0.1",
+  "id": "008",
+  "slug": "milk-crown",
+  "status": "in-review",
+  "title": {
+    "en": "A milk crown, 0.15 seconds, frozen and walked around",
+    "zh": "一滴牛奶的皇冠 · 0.15 秒，冻住，绕一圈"
+  },
+  "hook": {
+    "en": "A 960 fps high-speed clip of one milk drop, rebuilt in 3D. At the fullest crown time stops and the camera walks all the way around it, then the splash carries on.",
+    "zh": "一段 960 帧高速摄影里的一滴牛奶，重建成 3D。皇冠最满的一刻时间停住，镜头绕它走完整一圈，再让水花继续落下。"
+  },
+  "source": {
+    "work": "Milk crown HighSpeedPhoto (Phonon.b, 2019)",
+    "kind": "original",
+    "owner": "Phonon.b (CC BY-SA 4.0)",
+    "shot": "One milk drop hits a milk surface, raises a crown, collapses, throws up a jet and settles into rings (whole clip)",
+    "timecode": {
+      "start": "00:00:00.000",
+      "end": "00:00:06.465"
+    },
+    "rights": "cc-by-sa",
+    "referenceInRepo": false,
+    "fps": "24000/1001",
+    "frames": 155,
+    "width": 1920,
+    "height": 1080,
+    "sha256": "8d59dcd94f2d998a0acfb773b5b102ce03e946651d5fac0f51a4cfc7d8f71ebe"
+  },
+  "conversion": {
+    "kind": "leave-frame",
+    "also": [
+      "faithful"
+    ],
+    "note": {
+      "en": "The crown is fitted to the measured ellipse, the tall back prong and the long shadows. Time stops on source frame 35, the camera makes a full 360° turn and rises, returns to the original view, and the collapse, jet and ripples play out. One view can't fix the back wall or each droplet's depth, so the lip is smoother and the late ripples are cleaner than in the clip.",
+      "zh": "皇冠按量出来的椭圆、后面最高的那根尖和长影子拟合。时间停在原片第 35 帧，镜头转满 360° 并抬高，回到原机位后，塌落、中心水柱和涟漪接着放完。单个机位定不了背面和每颗水珠的深度，所以边缘比原片顺，后段涟漪也比原片规整。"
+    }
+  },
+  "engines": [
+    "blender"
+  ],
+  "models": [
+    {
+      "name": "GPT-6.3 Astra",
+      "via": "Codex on Flowith",
+      "effort": "max"
+    }
+  ],
+  "outputs": {
+    "remake": "",
+    "compare": "",
+    "breakdown": "",
+    "play": "",
+    "scene": "",
+    "template": "",
+    "preview": "media/preview.mp4",
+    "poster": "media/poster.jpg"
+  },
+  "evidence": {
+    "observed": [
+      "crown ellipse, impact point, back prong, left tips and shadow direction"
+    ],
+    "fitted": [
+      "rim break-up into 18 features and bead trajectories; camera and key light from the shadow"
+    ],
+    "inferred": [
+      "the back wall of the crown and each droplet's depth; the late ripples"
+    ]
+  },
+  "links": {
+    "flowith": "",
+    "x": "",
+    "release": ""
+  },
+  "credits": [
+    {
+      "name": "Phonon.b",
+      "role": "\"Milk crown HighSpeedPhoto\", CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Milk_crown_HighSpeedPhoto.webm"
+    }
+  ],
+  "license": {
+    "code": "MIT",
+    "renders": "CC-BY-SA-4.0",
+    "thirdParty": "The clip is CC BY-SA 4.0 by Phonon.b; renders derived from it are CC BY-SA 4.0. The clip is not stored here."
+  }
+}

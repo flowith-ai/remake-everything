@@ -20,6 +20,7 @@ Give your coding agent a clip from a film, an anime or a game. It rebuilds the s
 | 004 | [Curiosity at Dingo Gap · flown over Mars](remakes/004-mars-dunes) | Curiosity's view of the dune at Dingo Gap (NASA PIA17944, 2014) | 2D → 3D + Leave the frame | In review |
 | 005 | [Big Buck Bunny · morning stretch, then ink](remakes/005-big-buck-bunny-ink) | Big Buck Bunny (Blender Foundation, 2008) | 3D → 2D + New style | In review |
 | 006 | [Piranesi's Imaginary Prisons · flown through](remakes/006-piranesi-prisons) | The Drawbridge, Carceri d'invenzione VII (Giovanni Battista Piranesi, 1761) | 2D → 3D + Leave the frame | In review |
+| 008 | [A milk crown, 0.15 seconds, frozen and walked around](remakes/008-milk-crown) | Milk crown HighSpeedPhoto (Phonon.b, 2019) | Leave the frame + Shot for shot | In review |
 | 009 | [Yoshitoshi's Son Goku and the Jade Rabbit · walked around](remakes/009-yoshitoshi-son-goku) | Jade Rabbit: Sun Wukong (Tsukioka Yoshitoshi, 1889) | 2D → 3D + Leave the frame | In review |
 | 010 | [Comet NEOWISE over Lake Mead · flown to](remakes/010-neowise-comet) | Comet NEOWISE over Lake Mead (NPS photo, 2020) | 2D → 3D + Leave the frame | In review |
 | 011 | [A Trip to the Moon (1902) · the rocket in the eye](remakes/011-melies-moon) | A Trip to the Moon (Georges Méliès, 1902) | Shot for shot + Leave the frame | In review |
