@@ -1,0 +1,42 @@
+name: Remake this shot
+description: Suggest a shot for the next batch. The most-upvoted suggestions get remade first.
+title: "Remake: "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tell us which shot to remake in 3D and what should happen after the match. React with 👍 on suggestions you want to see; we pick from the top of the list for each batch.
+        Please don't attach or link pirated copies. A title and timecode are enough.
+  - type: input
+    id: work
+    attributes:
+      label: Film, anime, game, painting or clip
+      placeholder: "Interstellar (2014) · The Great Wave off Kanagawa (c.1831) · my own drone clip"
+    validations:
+      required: true
+  - type: input
+    id: shot
+    attributes:
+      label: Which shot (timecode, or describe it)
+      placeholder: "01:42:10–01:42:22, the spinning docking"
+    validations:
+      required: true
+  - type: dropdown
+    id: conversion
+    attributes:
+      label: After the match, what should happen?
+      options:
+        - Leave the frame (fly where the original camera never went)
+        - 2D → 3D (walk into a painting or a cartoon)
+        - 3D → 2D (turn it into ink, anime or a print)
+        - Make it playable
+        - Crossover with another remake
+        - Something else (describe below)
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why this shot?
+      description: One line is fine. What would make people stop scrolling?

@@ -1,0 +1,37 @@
+name: I'm remaking a shot
+description: Claim a shot you are remaking yourself, so others can follow along and help.
+title: "Remaking: "
+labels: ["remake-in-progress"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Follow the [skill](https://github.com/flowith-ai/remake-everything/blob/main/skills/remake-everything/SKILL.md). Keep your reference clip on your own machine; only renders and code go into the pull request.
+  - type: input
+    id: work
+    attributes:
+      label: What are you remaking
+      placeholder: "NASA Apollo 11 launch, 00:12–00:20"
+    validations:
+      required: true
+  - type: dropdown
+    id: rights
+    attributes:
+      label: Rights of the reference
+      options:
+        - Public domain (NASA, old artworks, old films)
+        - Creative Commons (CC0 / CC BY / CC BY-SA)
+        - My own footage
+        - Third-party (film, anime, game), reference stays local
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and model
+      placeholder: "Codex · GPT-6.3 Astra (Max) on Flowith"
+  - type: textarea
+    id: progress
+    attributes:
+      label: Progress
+      description: Post the first comparison frame or the hardest beat here when you have it.

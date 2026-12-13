@@ -57,6 +57,7 @@ No setup on your machine? [Run it on Flowith](docs/run-on-flowith.md): a Codex c
 | `compare --ref ref.mp4 --remake remake.mp4 --out cmp.mp4` | The comparison film. `--aspect 4:5 / 9:16 / 1:1 / 16:9`, `--layout wipe`, `--pass clay.mp4@3@1`, `--end-card` / `--no-end-card` (a short credit card is added by default) |
 | `sheet video.mp4 --every 12` | Numbered contact sheet of any video |
 | `new 004 my-shot` · `validate` · `gallery` | Start a remake folder, check it, rebuild this page |
+| `site --out site` | Builds the gallery website (one page per language, playable scenes included) for GitHub Pages |
 
 `diff` and `compare` refuse a remake whose frame rate or frame count differs from the reference, so drift is caught before anyone sees it.
 

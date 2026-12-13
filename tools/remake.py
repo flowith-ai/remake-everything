@@ -12,6 +12,7 @@ or set FFMPEG and FFPROBE to their paths.
   remake.py compare --ref r.mp4 --remake m.mp4   frame-locked comparison film
   remake.py validate remakes/002-...             check a remake folder before commit
   remake.py gallery                              rebuild the README galleries
+  remake.py site --out site                      build the gallery website (GitHub Pages)
 """
 import argparse
 import hashlib
@@ -487,6 +488,142 @@ def cmd_gallery(a):
         print(f"{readme}: {len(items)} remake(s)")
 
 
+SITE_CSS = """
+:root{color-scheme:dark;--bg:#0a0a0b;--card:#141416;--line:#26262a;--dim:#9a9aa2;--hi:#f5f5f7}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--hi);
+font:16px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Helvetica Neue",Arial,sans-serif}
+a{color:inherit}header{max-width:1200px;margin:0 auto;padding:72px 24px 40px}
+h1{font-size:clamp(40px,7vw,88px);line-height:1;margin:0;letter-spacing:-.03em;font-weight:800;font-style:italic;
+background:linear-gradient(90deg,#fff,#b9c2ff 55%,#ffb4e1);-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{font-size:clamp(18px,2.2vw,24px);color:var(--dim);max-width:760px;margin:20px 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;
+border-radius:999px;border:1px solid var(--line);text-decoration:none;font-weight:600;font-size:15px}
+.btn.main{background:var(--hi);color:#000;border-color:var(--hi)}.lang{float:right;color:var(--dim);font-size:14px;margin-top:-48px}
+main{max-width:1200px;margin:0 auto;padding:0 24px 80px;display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.card video,.card img{width:100%;aspect-ratio:4/5;object-fit:contain;display:block;background:#000}
+.meta{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.n{color:var(--dim);font-size:13px;letter-spacing:.04em}.t{font-weight:700;font-size:18px;line-height:1.3}
+.h{color:var(--dim);font-size:15px}.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:10px}
+.links a{font-size:13px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);text-decoration:none}
+.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;background:#23232a;color:#cfd3ff;margin-right:6px}
+footer{max-width:1200px;margin:0 auto;padding:0 24px 60px;color:var(--dim);font-size:13px}
+"""
+
+SITE_TEXT = {
+    "en": {"tag": "Any shot, remade in 3D. Then re-film it, play it, or reuse it.",
+           "star": "Star on GitHub", "run": "Remake yours on Flowith", "suggest": "Suggest the next shot",
+           "play": "Play", "watch": "Watch", "scene": "Scene file", "remix": "Remix on Flowith", "source": "Folder",
+           "rights": "Code MIT · our renders CC BY 4.0 · films, games and artworks belong to their owners and are not included. "
+                     "Rights holder? Open an issue with the takedown label or write to support@flowith.cc."},
+    "zh": {"tag": "任何镜头，用 3D 重制一遍。然后换机位重拍、玩起来、拿去复用。",
+           "star": "GitHub 点星", "run": "在 Flowith 上重制你的", "suggest": "提名下一个镜头",
+           "play": "玩", "watch": "看", "scene": "场景文件", "remix": "在 Flowith 做同款", "source": "文件夹",
+           "rights": "代码 MIT · 我们的渲染 CC BY 4.0 · 电影、游戏和画作归原权利人，仓库里不含原片。"
+                     "权利人如需修改或下架，请开带 takedown 标签的 issue，或写信 support@flowith.cc。"},
+}
+REPO_URL = "https://github.com/flowith-ai/remake-everything"
+
+
+def _site_media(src, folder, out, name):
+    """Copy a local output (path inside the remake folder) or fetch a URL into the site; return its site path."""
+    if not src:
+        return ""
+    dest = out / "media" / name
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    if str(src).startswith(("http://", "https://")):
+        if not src.split("?")[0].lower().endswith((".mp4", ".webm", ".webp", ".gif", ".jpg", ".jpeg", ".png")):
+            return ""
+        import urllib.request
+        dest = dest.with_suffix(Path(src.split("?")[0]).suffix.lower())
+        if not dest.exists():
+            req = urllib.request.Request(src, headers={"User-Agent": "remake-everything-site"})
+            with urllib.request.urlopen(req, timeout=120) as r, open(dest, "wb") as f:
+                shutil.copyfileobj(r, f)
+    else:
+        p = (folder / src).resolve()
+        if not p.is_file() or folder.resolve() not in p.parents:
+            raise Fail(f"{folder.name}: {src} is not a file in the folder")
+        dest = dest.with_suffix(p.suffix.lower())
+        shutil.copyfile(p, dest)
+    return dest.relative_to(out).as_posix()
+
+
+def cmd_site(a):
+    import html
+    out = Path(a.out).resolve()
+    if out == ROOT or ROOT not in out.parents and not a.force:
+        raise Fail("--out must be a new folder inside the repository (or pass --force)")
+    if out.exists():
+        if any(out.iterdir()) and not (out / ".nojekyll").exists():
+            raise Fail(f"{out} is not empty and is not a site this command built")
+        shutil.rmtree(out)
+    out.mkdir(parents=True)
+    cards = {"en": [], "zh": []}
+    count = 0
+    for folder in sorted((ROOT / "remakes").iterdir()):
+        if not folder.is_dir() or folder.name.startswith("_") or not (folder / "remake.json").exists():
+            continue
+        d = load_remake(folder)
+        if d.get("status") not in ("released",) and not a.include_review:
+            continue
+        o, links = d.get("outputs", {}), d.get("links", {})
+        preview = _site_media(o.get("preview") or o.get("compare"), folder, out, f"{folder.name}-preview")
+        poster = _site_media(o.get("poster"), folder, out, f"{folder.name}-poster")
+        play = ""
+        if (folder / "play" / "index.html").exists():
+            shutil.copytree(folder / "play", out / folder.name / "play")
+            play = f"{folder.name}/play/"
+        elif str(o.get("play", "")).startswith("http"):
+            play = o["play"]
+        count += 1
+        for lang in ("en", "zh"):
+            T = SITE_TEXT[lang]
+            e = lambda s: html.escape(str(s))
+            title = d["title"].get(lang) or d["title"]["en"]
+            hook = d.get("hook", {}).get(lang) or d.get("hook", {}).get("en", "")
+            conv = [CONV[lang].get(k, k) for k in [d["conversion"]["kind"]] + d["conversion"].get("also", [])]
+            if preview.endswith((".mp4", ".webm")):
+                media = (f'<video src="{e(preview)}" muted loop playsinline autoplay preload="metadata"'
+                         + (f' poster="{e(poster)}"' if poster else "") + "></video>")
+            elif preview:
+                media = f'<img src="{e(preview)}" alt="{e(title)}" loading="lazy">'
+            else:
+                media = f'<img src="{e(poster)}" alt="{e(title)}" loading="lazy">' if poster else ""
+            btns = []
+            if play:
+                btns.append(f'<a href="{e(play)}">{T["play"]}</a>')
+            if str(o.get("remake", "")).startswith("http"):
+                btns.append(f'<a href="{e(o["remake"])}">{T["watch"]}</a>')
+            if str(o.get("scene", "")).startswith("http"):
+                btns.append(f'<a href="{e(o["scene"])}">{T["scene"]}</a>')
+            if links.get("flowith"):
+                btns.append(f'<a href="{e(links["flowith"])}">{T["remix"]}</a>')
+            btns.append(f'<a href="{REPO_URL}/tree/main/remakes/{e(folder.name)}">{T["source"]}</a>')
+            cards[lang].append(
+                f'<article class="card">{media}<div class="meta"><div class="n">#{e(d["id"])} · {e(d["source"].get("work", ""))}</div>'
+                f'<div class="t">{e(title)}</div><div>{"".join(f"<span class=tag>{e(c)}</span>" for c in conv)}</div>'
+                f'<div class="h">{e(hook)}</div><div class="links">{"".join(btns)}</div></div></article>')
+    utm = "utm_source=github&utm_medium=pages&utm_campaign=remake-everything"
+    for lang, fname in (("en", "index.html"), ("zh", "zh.html")):
+        T = SITE_TEXT[lang]
+        other = ("zh.html", "中文") if lang == "en" else ("index.html", "English")
+        page = (f'<!doctype html><html lang="{"zh-CN" if lang == "zh" else "en"}"><head><meta charset="utf-8">'
+                f'<meta name="viewport" content="width=device-width,initial-scale=1"><title>Remake Everything</title>'
+                f'<meta name="description" content="{html.escape(T["tag"])}">'
+                f'<meta property="og:title" content="Remake Everything"><meta property="og:description" content="{html.escape(T["tag"])}">'
+                + (f'<meta property="og:image" content="{html.escape(a.og_image)}">' if a.og_image else "")
+                + f'<style>{SITE_CSS}</style></head><body><header><h1>Remake Everything</h1>'
+                f'<a class="lang" href="{other[0]}">{other[1]}</a><p>{T["tag"]}</p><div class="btns">'
+                f'<a class="btn main" href="{REPO_URL}">★ {T["star"]}</a>'
+                f'<a class="btn" href="https://flowith.io/?{utm}">{T["run"]}</a>'
+                f'<a class="btn" href="{REPO_URL}/issues/new?template=remake-request.yml">{T["suggest"]}</a></div></header>'
+                f'<main>{"".join(cards[lang])}</main><footer>{T["rights"]}</footer></body></html>\n')
+        (out / fname).write_text(page)
+    (out / ".nojekyll").write_text("")
+    print(f"{out}: {count} remake(s)")
+
+
 # ---------------------------------------------------------------- main
 
 def main(argv=None):
@@ -556,6 +693,13 @@ def main(argv=None):
     s = sub.add_parser("gallery", help="rebuild the README galleries from remakes/*/remake.json")
     s.add_argument("--include-planned", action="store_true")
     s.set_defaults(func=cmd_gallery)
+
+    s = sub.add_parser("site", help="build the static gallery site (GitHub Pages) from remakes/*/remake.json")
+    s.add_argument("--out", default="site")
+    s.add_argument("--include-review", action="store_true", help="also show remakes that are not released yet")
+    s.add_argument("--og-image", default="", help="absolute URL of the link-preview image")
+    s.add_argument("--force", action="store_true", help="allow --out outside the repository")
+    s.set_defaults(func=cmd_site)
 
     a = p.parse_args(argv)
     try:

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Rights holder? Ask for a change or removal
+    url: https://github.com/flowith-ai/remake-everything/issues/new?labels=takedown&title=Takedown%3A%20
+    about: Open an issue with the takedown label, or write to support@flowith.cc.
+  - name: Run a remake without installing anything
+    url: https://flowith.io/?utm_source=github&utm_medium=issue_template&utm_campaign=remake-everything
+    about: A Codex card with GPT-6.3 Astra and a cloud machine for the render.

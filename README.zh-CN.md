@@ -57,6 +57,7 @@ Agent 会裁出参考片段并测量，先在原机位把最难的那一拍对�
 | `compare --ref ref.mp4 --remake remake.mp4 --out cmp.mp4` | 对比片。`--aspect 4:5 / 9:16 / 1:1 / 16:9`、`--layout wipe`、`--pass clay.mp4@3@1`、`--end-card` / `--no-end-card`（默认在结尾加一张简短的署名卡） |
 | `sheet video.mp4 --every 12` | 任意视频的带帧号拼图 |
 | `new 004 my-shot` · `validate` · `gallery` | 新建重制目录、检查、重建本页列表 |
+| `site --out site` | 生成画廊网站（中英各一页，可玩场景一起放进去），用于 GitHub Pages |
 
 帧率或帧数和参考片对不上时，`diff` 和 `compare` 会直接拒绝，错位在给人看之前就被拦住。
 

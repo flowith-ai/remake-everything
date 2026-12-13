@@ -28,7 +28,7 @@ Large media (finished films, comparison films, 4K masters) go in a GitHub releas
 | `conversion` | `kind` is one of `faithful`, `2d-to-3d`, `3d-to-2d`, `film-to-game`, `game-to-film`, `combo`, `style`; `also` lists extra kinds; `note` says what happens after the shot-for-shot part |
 | `engines` | any of `blender`, `cpp`, `web` |
 | `models` | which model did what, through which tool, at which effort |
-| `outputs` | paths inside the folder or release URLs: `remake`, `compare`, `breakdown`, `play`, `scene`, `template` |
+| `outputs` | paths inside the folder or release URLs: `remake`, `compare`, `breakdown`, `play`, `scene`, `template`; optional `preview` (a short muted web clip, ≤ 8 MB, shown on the gallery site) and `poster` (a still) |
 | `evidence` | `ssimMean` from `remake.py diff`, and three lists: what was `observed` in the shot, `fitted` to it, or `inferred` |
 | `links` | `flowith`, `x`, `release` |
 | `license` | `code`, `renders`, and a sentence on third-party material |
