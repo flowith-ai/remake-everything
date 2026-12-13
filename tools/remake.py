@@ -68,6 +68,14 @@ def ffmpeg(args):
     return run([tool("ffmpeg"), "-hide_banner", "-nostdin", "-y", "-loglevel", "error"] + args)
 
 
+def ffmpeg_version():
+    try:
+        first = run([tool("ffmpeg"), "-hide_banner", "-version"]).splitlines()[0]
+    except Exception:
+        return "unknown"
+    return first.split(" Copyright")[0].replace("ffmpeg version ", "")
+
+
 def sha256(path):
     h = hashlib.sha256()
     with open(path, "rb") as f:
@@ -216,8 +224,8 @@ def cmd_diff(a):
     w = a.width
     h = int(round(w * r["height"] / r["width"] / 2)) * 2
     log = out / "ssim.log"
-    graph = (f"[0:v]trim=end_frame={n},{cover(w, h)},format=gray[a];"
-             f"[1:v]trim=end_frame={n},{cover(w, h)},format=gray[b];"
+    graph = (f"[0:v]trim=end_frame={n},setpts=PTS-STARTPTS,{cover(w, h)},format=gray[a];"
+             f"[1:v]trim=end_frame={n},setpts=PTS-STARTPTS,{cover(w, h)},format=gray[b];"
              f"[a][b]ssim=stats_file='{str(log)}'")
     ffmpeg(["-i", a.ref, "-i", a.remake, "-lavfi", graph, "-f", "null", "-"])
     scores = []
@@ -235,19 +243,20 @@ def cmd_diff(a):
         "remake": {k: m[k] for k in ("fps", "frames", "width", "height")},
         "comparedFrames": n,
         "comparedAt": f"{w}x{h} luma",
+        "ffmpeg": ffmpeg_version(),
         "ssim": {
             "mean": round(sum(values) / len(values), 4),
             "p10": round(values[int(0.1 * (len(values) - 1))], 4),
             "min": round(values[0], 4),
         },
         "worstFrames": [{"frame": f, "ssim": round(s, 4)} for f, s in worst],
-        "note": "SSIM is a coarse alignment check, not a quality score. Read the edge overlay at the worst frames.",
+        "note": "SSIM is a coarse alignment check, not a quality score, and it shifts with the FFmpeg build. Compare scores from the same build only, and read the edge overlay at the worst frames.",
     }
     (out / "diff.json").write_text(json.dumps(report, indent=2) + "\n")
     overlay = out / "edges.mp4"
-    graph = (f"[0:v]trim=end_frame={n},{cover(w, h)},edgedetect=low=0.08:high=0.25,format=rgb24,"
+    graph = (f"[0:v]trim=end_frame={n},setpts=PTS-STARTPTS,{cover(w, h)},edgedetect=low=0.08:high=0.25,format=rgb24,"
              f"colorchannelmixer=rr=1:rg=0:rb=0:gr=0:gg=0.25:gb=0:br=0:bg=0:bb=0.25[a];"
-             f"[1:v]trim=end_frame={n},{cover(w, h)},edgedetect=low=0.08:high=0.25,format=rgb24,"
+             f"[1:v]trim=end_frame={n},setpts=PTS-STARTPTS,{cover(w, h)},edgedetect=low=0.08:high=0.25,format=rgb24,"
              f"colorchannelmixer=rr=0:rg=0:rb=0:gr=0:gg=1:gb=0:br=0:bg=0:bb=1[b];"
              f"[a][b]blend=all_mode=lighten,format=yuv420p")
     ffmpeg(["-i", a.ref, "-i", a.remake, "-lavfi", graph, "-c:v", "libx264", "-crf", "18", str(overlay)])
