@@ -1,0 +1,89 @@
+{
+  "schema": "remake-everything/0.1",
+  "id": "012",
+  "slug": "great-wave",
+  "status": "in-review",
+  "title": {
+    "en": "The Great Wave off Kanagawa · walked into",
+    "zh": "《神奈川冲浪里》· 走进浪里"
+  },
+  "hook": {
+    "en": "Hokusai's print rebuilt in 3D until the two are hard to tell apart. Then the wave breaks and the camera rides under it to Fuji.",
+    "zh": "北斋的版画用 3D 重建到上下难分。然后浪真的翻下来，镜头从浪底下穿过去，看见富士山。"
+  },
+  "source": {
+    "work": "The Great Wave off Kanagawa (Katsushika Hokusai, c.1831)",
+    "kind": "archive",
+    "owner": "Public domain",
+    "shot": "The whole print",
+    "timecode": {
+      "start": "00:00:00.000",
+      "end": "00:00:00.000"
+    },
+    "rights": "public-domain",
+    "referenceInRepo": false,
+    "fps": "24/1",
+    "frames": 1,
+    "width": 4335,
+    "height": 2990,
+    "sha256": ""
+  },
+  "conversion": {
+    "kind": "2d-to-3d",
+    "also": [],
+    "note": {
+      "en": "The crest folds, the boats pitch, the camera drops to the boats, passes under the curl and comes out facing Fuji, then returns to the print.",
+      "zh": "浪尖卷下来，三条船起伏，镜头降到船的高度，从浪卷下面穿过去，正对富士山，再回到原画。"
+    }
+  },
+  "engines": [
+    "blender"
+  ],
+  "models": [
+    {
+      "name": "GPT-6.3 Astra",
+      "via": "Codex on Flowith",
+      "effort": "max"
+    }
+  ],
+  "outputs": {
+    "remake": "",
+    "compare": "",
+    "breakdown": "",
+    "play": "",
+    "scene": "",
+    "template": "",
+    "preview": "media/preview.mp4",
+    "poster": "media/poster.jpg"
+  },
+  "evidence": {
+    "ssimMean": null,
+    "observed": [
+      "the print's composition, palette and line work"
+    ],
+    "fitted": [
+      "the registered 3D view at the print camera (first-frame luma SSIM 0.92 in the 4:5 comparison)"
+    ],
+    "inferred": [
+      "the far side of the wave and Fuji's lower slopes",
+      "the sea between the boats and the mountain"
+    ]
+  },
+  "links": {
+    "flowith": "",
+    "x": "",
+    "release": ""
+  },
+  "credits": [
+    {
+      "name": "Katsushika Hokusai",
+      "role": "original print (c.1831, public domain)",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Great_Wave_off_Kanagawa.jpg"
+    }
+  ],
+  "license": {
+    "code": "MIT",
+    "renders": "CC-BY-4.0",
+    "thirdParty": "The print is public domain; its scan is used as texture in the remake."
+  }
+}

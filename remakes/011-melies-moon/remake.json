@@ -1,0 +1,93 @@
+{
+  "schema": "remake-everything/0.1",
+  "id": "011",
+  "slug": "melies-moon",
+  "status": "in-review",
+  "title": {
+    "en": "A Trip to the Moon (1902) · the rocket in the eye",
+    "zh": "《月球旅行记》（1902）· 火箭扎进月亮眼睛"
+  },
+  "hook": {
+    "en": "Méliès's most famous shot, rebuilt in 3D frame for frame. Then the camera walks off his stage: the Moon is a plaster prop on a timber frame.",
+    "zh": "梅里爱最有名的镜头，用 3D 逐帧重建。然后镜头走下他的舞台：月亮原来是木架上的石膏道具。"
+  },
+  "source": {
+    "work": "A Trip to the Moon (Georges Méliès, 1902)",
+    "kind": "archive",
+    "owner": "Public domain (Méliès died 1938)",
+    "shot": "The Moon's face approaches through the clouds and the capsule lands in its eye (substitution splice at frame 82)",
+    "timecode": {
+      "start": "00:06:07.500",
+      "end": "00:06:15.500"
+    },
+    "rights": "public-domain",
+    "referenceInRepo": false,
+    "fps": "24/1",
+    "frames": 192,
+    "width": 1440,
+    "height": 1080,
+    "sha256": ""
+  },
+  "conversion": {
+    "kind": "faithful",
+    "also": [
+      "leave-frame"
+    ],
+    "note": {
+      "en": "After eight matched seconds the camera leaves the original position, passes the capsule, and reveals the painted flats, muslin sky and the carriage under the Moon: how the shot was made in 1902.",
+      "zh": "逐帧对上的 8 秒之后，镜头离开原机位，掠过火箭，看到画布景、纱幕天空和月亮下面的推车：1902 年这个镜头是怎么拍的。"
+    }
+  },
+  "engines": [
+    "blender"
+  ],
+  "models": [
+    {
+      "name": "GPT-6.3 Astra",
+      "via": "Codex on Flowith",
+      "effort": "max"
+    }
+  ],
+  "outputs": {
+    "remake": "",
+    "compare": "",
+    "breakdown": "",
+    "play": "",
+    "scene": "",
+    "template": "",
+    "preview": "media/preview.mp4",
+    "poster": "media/poster.jpg"
+  },
+  "evidence": {
+    "ssimMean": null,
+    "observed": [
+      "the Moon's size, position and silhouette per frame",
+      "the capsule substitution at frame 82",
+      "the 4:3 gate and cloud flats"
+    ],
+    "fitted": [
+      "the Moon's facial tones sampled from the clip onto the rebuilt relief"
+    ],
+    "inferred": [
+      "the stage, timber frame and carriage behind the Moon (never shown in the film)",
+      "the capsule's far side"
+    ]
+  },
+  "links": {
+    "flowith": "",
+    "x": "",
+    "release": ""
+  },
+  "credits": [
+    {
+      "name": "Georges Méliès",
+      "role": "original film (1902, public domain)",
+      "url": "https://commons.wikimedia.org/wiki/File:Le_Voyage_dans_la_Lune_(1902).webm"
+    }
+  ],
+  "license": {
+    "code": "MIT",
+    "renders": "CC-BY-4.0",
+    "thirdParty": "The 1902 film is public domain and is not stored in this folder."
+  }
+}

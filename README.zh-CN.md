@@ -6,12 +6,19 @@
 
 <sub>[English](README.md) · **简体中文**</sub>
 
+<p align="center"><img src="docs/media/wall.webp" alt="上面原作，下面 3D 重制：神奈川冲浪里、月球旅行记、NASA 龙飞船对接" width="100%"></p>
+
+<p align="center"><b><a href="https://flowith-ai.github.io/remake-everything/zh.html">▶ 看画廊</a></b> · <b><a href="#让你的-agent-重制一个镜头">装 Skill</a></b> · <b><a href="https://flowith.io/?utm_source=github&utm_medium=readme&utm_campaign=remake-everything&utm_content=hero_zh">在 Flowith 上重制你的</a></b></p>
+
 ## 重制作品
 
 <!-- gallery:start -->
 | # | 重制 | 原作 | 转换 | 状态 |
 | --- | --- | --- | --- | --- |
 | 000 | [《1984》广告 · 整支重建](remakes/000-rebuilding-1984) · [▶](https://github.com/flowith-ai/rebuilding-1984/raw/main/docs/media/hero.webp) | Apple’s 1984 commercial (1984) | 逐帧复刻 + 换风格 | 已发布 |
+| 001 | [NASA 载人龙飞船对接空间站](remakes/001-iss-dm2-docking) | NASA DM-2 docking (2020) | 逐帧复刻 + 离开原机位 + 电影 → 可玩 | 审核中 |
+| 011 | [《月球旅行记》（1902）· 火箭扎进月亮眼睛](remakes/011-melies-moon) | A Trip to the Moon (Georges Méliès, 1902) | 逐帧复刻 + 离开原机位 | 审核中 |
+| 012 | [《神奈川冲浪里》· 走进浪里](remakes/012-great-wave) | The Great Wave off Kanagawa (Katsushika Hokusai, c.1831) | 2D → 3D | 审核中 |
 <!-- gallery:end -->
 
 新作品一批一批上。点 Watch 可以第一时间看到，也可以[告诉我们下一个重制哪个镜头](../../issues/new?labels=suggestion&title=Remake%3A%20)。

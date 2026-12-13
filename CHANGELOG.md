@@ -5,6 +5,9 @@
 - `site` builds the gallery website for GitHub Pages: a comparison wall in English and Chinese, with each remake's playable scene copied in.
 - Issue forms: suggest the next shot, or claim a shot you are remaking.
 - `remake.json` outputs can carry a `preview` web clip and a `poster` still.
+- New conversion kind `leave-frame`: the camera leaves the original position after the match.
+- README opens with a comparison wall and three buttons: the gallery, the skill, and Flowith.
+- Remakes #001 NASA Crew Dragon docking, #011 A Trip to the Moon and #012 The Great Wave (in review).
 - `diff` pairs frames by index even when a clip's timestamps don't start at zero, and records the FFmpeg build in `diff.json`. SSIM moves with the build, so only compare scores made with the same one.
 - `compare` now closes with a short credit card by default ("Remade with Remake Everything" and the repository address). Pass `--end-card "a|b"` for your own text or `--no-end-card` to leave it off.
 

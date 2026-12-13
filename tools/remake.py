@@ -360,7 +360,7 @@ REQUIRED = {
 }
 STATUS = {"planned", "in-production", "in-review", "released"}
 RIGHTS = {"third-party", "cc-by", "cc0", "public-domain", "own"}
-CONVERSIONS = {"faithful", "2d-to-3d", "3d-to-2d", "film-to-game", "game-to-film", "combo", "style"}
+CONVERSIONS = {"faithful", "leave-frame", "2d-to-3d", "3d-to-2d", "film-to-game", "game-to-film", "combo", "style"}
 
 
 def load_remake(folder):
@@ -459,9 +459,9 @@ LANG = {
         "empty": "_第一批重制正在制作。_"},
 }
 CONV = {
-    "en": {"faithful": "Shot for shot", "2d-to-3d": "2D → 3D", "3d-to-2d": "3D → 2D", "film-to-game": "Film → playable",
+    "en": {"faithful": "Shot for shot", "leave-frame": "Leave the frame", "2d-to-3d": "2D → 3D", "3d-to-2d": "3D → 2D", "film-to-game": "Film → playable",
            "game-to-film": "Game → film", "combo": "Crossover", "style": "New style"},
-    "zh": {"faithful": "逐帧复刻", "2d-to-3d": "2D → 3D", "3d-to-2d": "3D → 2D", "film-to-game": "电影 → 可玩",
+    "zh": {"faithful": "逐帧复刻", "leave-frame": "离开原机位", "2d-to-3d": "2D → 3D", "3d-to-2d": "3D → 2D", "film-to-game": "电影 → 可玩",
            "game-to-film": "游戏 → 电影", "combo": "跨作品衔接", "style": "换风格"},
 }
 
