@@ -7,7 +7,7 @@ description: Remake a shot from a film, anime, game or any video in 3D, frame fo
 
 A remake has two halves. **First, match the original shot frame for frame in 3D.** Then do one thing only 3D can do: leave the original camera, switch dimension, or make it playable. The first half earns the second; never skip it.
 
-Tools live in the repository root: `python3 tools/remake.py <command>` (Python 3.9+, FFmpeg). Read [the pack format](../../spec/remake-pack.md) before writing outputs.
+Tools: `python3 tools/remake.py <command>` from the repository root (Python 3.9+, FFmpeg). If you only have this skill, get them first: `git clone --depth 1 https://github.com/flowith-ai/remake-everything`. Read [the pack format](https://github.com/flowith-ai/remake-everything/blob/main/spec/remake-pack.md) before writing outputs.
 
 ## 1. Take in the reference
 
@@ -51,7 +51,7 @@ Pick one and make it land. Read [conversions](references/conversions.md).
 
 ## 6. Package
 
-Write the folder in [the pack format](../../spec/remake-pack.md): `remake.json`, `README.md`, `build.md`, `scene/scene.glb` with `cameras.json`, `src/`, `play/index.html`, and big films as release assets. Run `remake.py validate remakes/<id>-<slug>` and fix everything it reports.
+Write the folder in [the pack format](https://github.com/flowith-ai/remake-everything/blob/main/spec/remake-pack.md): `remake.json`, `README.md`, `build.md`, `scene/scene.glb` with `cameras.json`, `src/`, `play/index.html`, and big films as release assets. Run `remake.py validate remakes/<id>-<slug>` and fix everything it reports.
 
 ## Rules
 
