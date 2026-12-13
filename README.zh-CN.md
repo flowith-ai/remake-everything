@@ -17,6 +17,7 @@
 | --- | --- | --- | --- | --- |
 | 000 | [《1984》广告 · 整支重建](remakes/000-rebuilding-1984) · [▶](https://github.com/flowith-ai/rebuilding-1984/raw/main/docs/media/hero.webp) | Apple’s 1984 commercial (1984) | 逐帧复刻 + 换风格 | 已发布 |
 | 001 | [NASA 载人龙飞船对接空间站](remakes/001-iss-dm2-docking) | NASA DM-2 docking (2020) | 逐帧复刻 + 离开原机位 + 电影 → 可玩 | 审核中 |
+| 003 | [北斋的浪，一口气流进《千里江山图》](remakes/003-wave-to-mountains) | The Great Wave off Kanagawa (Katsushika Hokusai, c.1831) → A Thousand Li of Rivers and Mountains (Wang Ximeng, 1113) | 跨作品衔接 + 2D → 3D | 审核中 |
 | 004 | [好奇号在 Dingo Gap · 飞过火星沙丘](remakes/004-mars-dunes) | Curiosity's view of the dune at Dingo Gap (NASA PIA17944, 2014) | 2D → 3D + 离开原机位 | 审核中 |
 | 005 | [Big Buck Bunny · 伸懒腰，然后变成水墨](remakes/005-big-buck-bunny-ink) | Big Buck Bunny (Blender Foundation, 2008) | 3D → 2D + 换风格 | 审核中 |
 | 006 | [皮拉内西《监狱幻想》· 飞进不可能的建筑](remakes/006-piranesi-prisons) | The Drawbridge, Carceri d'invenzione VII (Giovanni Battista Piranesi, 1761) | 2D → 3D + 离开原机位 | 审核中 |

@@ -17,6 +17,7 @@ Give your coding agent a clip from a film, an anime or a game. It rebuilds the s
 | --- | --- | --- | --- | --- |
 | 000 | [1984 · the commercial, rebuilt](remakes/000-rebuilding-1984) · [▶](https://github.com/flowith-ai/rebuilding-1984/raw/main/docs/media/hero.webp) | Apple’s 1984 commercial (1984) | Shot for shot + New style | Released |
 | 001 | [NASA Crew Dragon docks with the ISS](remakes/001-iss-dm2-docking) | NASA DM-2 docking (2020) | Shot for shot + Leave the frame + Film → playable | In review |
+| 003 | [Hokusai's wave flows into Wang Ximeng's mountains](remakes/003-wave-to-mountains) | The Great Wave off Kanagawa (Katsushika Hokusai, c.1831) → A Thousand Li of Rivers and Mountains (Wang Ximeng, 1113) | Crossover + 2D → 3D | In review |
 | 004 | [Curiosity at Dingo Gap · flown over Mars](remakes/004-mars-dunes) | Curiosity's view of the dune at Dingo Gap (NASA PIA17944, 2014) | 2D → 3D + Leave the frame | In review |
 | 005 | [Big Buck Bunny · morning stretch, then ink](remakes/005-big-buck-bunny-ink) | Big Buck Bunny (Blender Foundation, 2008) | 3D → 2D + New style | In review |
 | 006 | [Piranesi's Imaginary Prisons · flown through](remakes/006-piranesi-prisons) | The Drawbridge, Carceri d'invenzione VII (Giovanni Battista Piranesi, 1761) | 2D → 3D + Leave the frame | In review |

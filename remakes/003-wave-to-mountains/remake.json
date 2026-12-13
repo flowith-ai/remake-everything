@@ -1,0 +1,94 @@
+{
+  "schema": "remake-everything/0.1",
+  "id": "003",
+  "slug": "wave-to-mountains",
+  "status": "in-review",
+  "title": {
+    "en": "Hokusai's wave flows into Wang Ximeng's mountains",
+    "zh": "北斋的浪，一口气流进《千里江山图》"
+  },
+  "hook": {
+    "en": "One continuous shot across seven centuries: into the curl of the Great Wave, Fuji's snow turns into a blue-green peak, and the camera comes out on the bridge of A Thousand Li of Rivers and Mountains.",
+    "zh": "一镜跨七百年：钻进神奈川冲浪里的浪卷，富士山的雪变成一座青绿山峰，镜头从《千里江山图》的长桥上出来。"
+  },
+  "source": {
+    "work": "The Great Wave off Kanagawa (Katsushika Hokusai, c.1831) → A Thousand Li of Rivers and Mountains (Wang Ximeng, 1113)",
+    "kind": "archive",
+    "owner": "Public domain",
+    "shot": "From the whole print of the Great Wave to the long-bridge section of the scroll",
+    "timecode": {
+      "start": "00:00:00.000",
+      "end": "00:00:00.000"
+    },
+    "rights": "public-domain",
+    "referenceInRepo": false,
+    "fps": "24/1",
+    "frames": 1,
+    "width": 4335,
+    "height": 2990,
+    "sha256": ""
+  },
+  "conversion": {
+    "kind": "combo",
+    "also": [
+      "2d-to-3d"
+    ],
+    "note": {
+      "en": "Builds on the 3D stages of #012 and #013. The camera follows #012's path into the curl; masks for sky, mountain, water and curl uncover the scroll at different rates, so Fuji's snow becomes the central summit. It ends registered on the scroll scan. Up close the foam can read as paper cut-outs, and the bridge has heavier beams than the tiny painted one.",
+      "zh": "在 #012、#013 两个 3D 场景上接起来。镜头沿 #012 的路线钻进浪卷；天、山、水、浪各用一层遮罩按不同速度揭开下一幅画，富士山的雪变成中间那座主峰；最后对齐停在长卷原画上。离得最近时浪花像剪纸，桥的梁柱比画里那座小桥粗重。"
+    }
+  },
+  "engines": [
+    "blender"
+  ],
+  "models": [
+    {
+      "name": "GPT-6.3 Astra",
+      "via": "Codex on Flowith",
+      "effort": "max"
+    }
+  ],
+  "outputs": {
+    "remake": "",
+    "compare": "",
+    "breakdown": "",
+    "play": "",
+    "scene": "",
+    "template": "",
+    "preview": "media/preview.mp4",
+    "poster": "media/poster.jpg"
+  },
+  "evidence": {
+    "observed": [
+      "the opening wave silhouette, Fuji between hull and curl, the final bridge placement"
+    ],
+    "fitted": [
+      "#012's lens axis and camera; #013's pavilion and bridge"
+    ],
+    "inferred": [
+      "the inside of the curl, the in-between landscape and the mist that hides the change of projection"
+    ]
+  },
+  "links": {
+    "flowith": "",
+    "x": "",
+    "release": ""
+  },
+  "credits": [
+    {
+      "name": "Katsushika Hokusai",
+      "role": "original print (c.1831, public domain)",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Great_Wave_off_Kanagawa.jpg"
+    },
+    {
+      "name": "Wang Ximeng",
+      "role": "original scroll (1113, Palace Museum, public domain)",
+      "url": "https://commons.wikimedia.org/wiki/Category:A_Thousand_Li_of_Rivers_and_Mountains"
+    }
+  ],
+  "license": {
+    "code": "MIT",
+    "renders": "CC-BY-4.0",
+    "thirdParty": "Both works are public domain; their scans are used as texture in the remake."
+  }
+}
