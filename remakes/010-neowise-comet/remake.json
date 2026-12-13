@@ -1,0 +1,96 @@
+{
+  "schema": "remake-everything/0.1",
+  "id": "010",
+  "slug": "neowise-comet",
+  "status": "in-review",
+  "title": {
+    "en": "Comet NEOWISE over Lake Mead · flown to",
+    "zh": "NEOWISE 彗星 · 从湖边飞过去"
+  },
+  "hook": {
+    "en": "A real 2020 photo of a tiny comet over a lake, rebuilt in 3D. Then the camera lifts off, leaves the atmosphere and shows how big it is.",
+    "zh": "2020 年一张真实照片：湖上空一颗小小的彗星。用 3D 重建后，镜头从湖边起飞、冲出大气层，才看清它有多大。"
+  },
+  "source": {
+    "work": "Comet NEOWISE over Lake Mead (NPS photo, 2020)",
+    "kind": "archive",
+    "owner": "National Park Service (public domain)",
+    "shot": "The whole photo",
+    "timecode": {
+      "start": "00:00:00.000",
+      "end": "00:00:00.000"
+    },
+    "rights": "public-domain",
+    "referenceInRepo": false,
+    "fps": "24/1",
+    "frames": 1,
+    "width": 8241,
+    "height": 5169,
+    "sha256": ""
+  },
+  "conversion": {
+    "kind": "2d-to-3d",
+    "also": [
+      "leave-frame"
+    ],
+    "note": {
+      "en": "The sky turns, the tail streams and the lake ripples; then the camera rises past the ridge, out of the atmosphere, to the comet over Earth's curve, and back to the photo. Scale and distance are cinematic, not astronomical.",
+      "zh": "星空转、彗尾流动、湖面起涟漪；然后镜头越过山脊、冲出大气层，看到地球弧线上方的彗星，再回到照片。尺度和距离是电影化的，不是天文测量。"
+    }
+  },
+  "engines": [
+    "blender",
+    "web"
+  ],
+  "models": [
+    {
+      "name": "GPT-6.3 Astra",
+      "via": "Codex on Flowith",
+      "effort": "max"
+    },
+    {
+      "name": "Nano Banana 3",
+      "via": "Flowith",
+      "effort": "4 original plates for unseen terrain and space"
+    }
+  ],
+  "outputs": {
+    "remake": "",
+    "compare": "",
+    "breakdown": "",
+    "play": "",
+    "scene": "",
+    "template": "",
+    "preview": "media/preview.mp4",
+    "poster": "media/poster.jpg"
+  },
+  "evidence": {
+    "ssimMean": null,
+    "observed": [
+      "ridge profile, shoreline pieces, clouds, twilight gradient and comet position"
+    ],
+    "fitted": [
+      "the registered first frame (mean difference 1.52/255 per channel)"
+    ],
+    "inferred": [
+      "the backs of the hills, the town lights, Earth from orbit and the close-up comet (four Nano Banana 3 plates)"
+    ]
+  },
+  "links": {
+    "flowith": "",
+    "x": "",
+    "release": ""
+  },
+  "credits": [
+    {
+      "name": "National Park Service / Andrew Cattoir (Lake Mead NRA)",
+      "role": "reference photo, 13 July 2020, public domain",
+      "url": "https://www.nps.gov/lake/"
+    }
+  ],
+  "license": {
+    "code": "MIT",
+    "renders": "CC-BY-4.0",
+    "thirdParty": "The NPS photo is public domain and is used as texture."
+  }
+}
