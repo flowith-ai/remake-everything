@@ -1,0 +1,95 @@
+{
+  "schema": "remake-everything/0.1",
+  "id": "004",
+  "slug": "mars-dunes",
+  "status": "in-review",
+  "title": {
+    "en": "Curiosity at Dingo Gap · flown over Mars",
+    "zh": "好奇号在 Dingo Gap · 飞过火星沙丘"
+  },
+  "hook": {
+    "en": "A 2014 Curiosity photo of the dune it just crossed, rebuilt in 3D on top of the mosaic. Then the camera lifts off the rover's tracks and flies over the dune field.",
+    "zh": "2014 年好奇号回望刚翻过的沙丘拍的照片，用 3D 重建到和原图重合。然后镜头从车辙上起飞，飞过整片沙丘。"
+  },
+  "source": {
+    "work": "Curiosity's view of the dune at Dingo Gap (NASA PIA17944, 2014)",
+    "kind": "archive",
+    "owner": "NASA/JPL-Caltech/MSSS (public domain)",
+    "shot": "The whole mosaic",
+    "timecode": {
+      "start": "00:00:00.000",
+      "end": "00:00:00.000"
+    },
+    "rights": "public-domain",
+    "referenceInRepo": false,
+    "fps": "24/1",
+    "frames": 1,
+    "width": 4890,
+    "height": 3361,
+    "sha256": ""
+  },
+  "conversion": {
+    "kind": "2d-to-3d",
+    "also": [
+      "leave-frame"
+    ],
+    "note": {
+      "en": "Wind lifts sand off the crest; the camera rises from the rover's eye height over the crest and flies across the dune field, then returns to the photo.",
+      "zh": "风把沙脊上的沙吹起来；镜头从火星车眼睛的高度升起，越过沙脊飞过整片沙丘，再回到照片。"
+    }
+  },
+  "engines": [
+    "blender"
+  ],
+  "models": [
+    {
+      "name": "GPT-6.3 Astra",
+      "via": "Codex on Flowith",
+      "effort": "max"
+    },
+    {
+      "name": "Nano Banana 3",
+      "via": "Flowith",
+      "effort": "2 original studies for unseen terrain"
+    }
+  ],
+  "outputs": {
+    "remake": "",
+    "compare": "",
+    "breakdown": "",
+    "play": "",
+    "scene": "",
+    "template": "",
+    "preview": "media/preview.mp4",
+    "poster": "media/poster.jpg"
+  },
+  "evidence": {
+    "ssimMean": null,
+    "observed": [
+      "the crest, both wheel tracks, the dark rocks and the far mountains"
+    ],
+    "fitted": [
+      "the registered first frame (mean difference about 2.6/255)"
+    ],
+    "inferred": [
+      "the lee basin and dune field beyond the crest"
+    ]
+  },
+  "links": {
+    "flowith": "",
+    "x": "",
+    "release": ""
+  },
+  "credits": [
+    {
+      "name": "NASA/JPL-Caltech/MSSS",
+      "role": "PIA17944, Curiosity Mastcam mosaic, 9 February 2014 (public domain)",
+      "url": "https://science.nasa.gov/photojournal/curiositys-color-view-of-martian-dune-after-crossing-it/"
+    }
+  ],
+  "license": {
+    "code": "MIT",
+    "renders": "CC-BY-4.0",
+    "thirdParty": "The NASA mosaic is public domain and is used as texture. No NASA logos appear."
+  }
+}
