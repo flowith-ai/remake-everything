@@ -1,0 +1,90 @@
+{
+  "schema": "remake-everything/0.1",
+  "id": "005",
+  "slug": "big-buck-bunny-ink",
+  "status": "in-review",
+  "title": {
+    "en": "Big Buck Bunny · morning stretch, then ink",
+    "zh": "Big Buck Bunny · 伸懒腰，然后变成水墨"
+  },
+  "hook": {
+    "en": "The open movie's opening stretch, re-rendered from its own production files and locked to the original, then washed into ink on paper.",
+    "zh": "开源电影里兔子出洞伸懒腰那一段，用它自己公开的工程文件重渲、和原片逐帧对齐，然后化成白纸上的水墨。"
+  },
+  "source": {
+    "work": "Big Buck Bunny (Blender Foundation, 2008)",
+    "kind": "open-movie",
+    "owner": "Blender Foundation (CC BY 3.0)",
+    "shot": "Big Buck climbs out of his burrow, stretches, yawns, scratches his head and waddles off",
+    "timecode": {
+      "start": "00:00:48.000",
+      "end": "00:00:56.000"
+    },
+    "rights": "cc-by",
+    "referenceInRepo": false,
+    "fps": "24/1",
+    "frames": 192,
+    "width": 1920,
+    "height": 1080,
+    "sha256": ""
+  },
+  "conversion": {
+    "kind": "3d-to-2d",
+    "also": [
+      "style"
+    ],
+    "note": {
+      "en": "Not an independent rebuild: the agent found the film's public production files, re-rendered the set and Bunny, and locked the composite to the original. From 8 seconds the camera pulls back while the colour gives way to ink on paper.",
+      "zh": "不是独立重建：Agent 找到了这部电影公开的制作文件，重渲场景和兔子，再和原片逐帧对齐合成。第 8 秒起镜头后拉，颜色褪成白纸上的水墨。"
+    }
+  },
+  "engines": [
+    "blender"
+  ],
+  "models": [
+    {
+      "name": "GPT-6.3 Astra",
+      "via": "Codex on Flowith",
+      "effort": "max"
+    }
+  ],
+  "outputs": {
+    "remake": "",
+    "compare": "",
+    "breakdown": "",
+    "play": "",
+    "scene": "",
+    "template": "",
+    "preview": "media/preview.mp4",
+    "poster": "media/poster.jpg"
+  },
+  "evidence": {
+    "ssimMean": null,
+    "observed": [
+      "camera framing and acting beats of production frames 7–198"
+    ],
+    "fitted": [
+      "camera drift, contact shadows and grass/rock holdouts measured against the film"
+    ],
+    "inferred": [
+      "the ink look and the pullback after the match"
+    ]
+  },
+  "links": {
+    "flowith": "",
+    "x": "",
+    "release": ""
+  },
+  "credits": [
+    {
+      "name": "Blender Foundation",
+      "role": "Big Buck Bunny (2008), film and production files, CC BY 3.0",
+      "url": "https://peach.blender.org/"
+    }
+  ],
+  "license": {
+    "code": "MIT",
+    "renders": "CC-BY-3.0 (derived from Big Buck Bunny © Blender Foundation | www.bigbuckbunny.org)",
+    "thirdParty": "Big Buck Bunny is CC BY 3.0. The film is not stored here; the remake reuses its public production files."
+  }
+}

@@ -17,6 +17,7 @@ Give your coding agent a clip from a film, an anime or a game. It rebuilds the s
 | --- | --- | --- | --- | --- |
 | 000 | [1984 · the commercial, rebuilt](remakes/000-rebuilding-1984) · [▶](https://github.com/flowith-ai/rebuilding-1984/raw/main/docs/media/hero.webp) | Apple’s 1984 commercial (1984) | Shot for shot + New style | Released |
 | 001 | [NASA Crew Dragon docks with the ISS](remakes/001-iss-dm2-docking) | NASA DM-2 docking (2020) | Shot for shot + Leave the frame + Film → playable | In review |
+| 005 | [Big Buck Bunny · morning stretch, then ink](remakes/005-big-buck-bunny-ink) | Big Buck Bunny (Blender Foundation, 2008) | 3D → 2D + New style | In review |
 | 011 | [A Trip to the Moon (1902) · the rocket in the eye](remakes/011-melies-moon) | A Trip to the Moon (Georges Méliès, 1902) | Shot for shot + Leave the frame | In review |
 | 012 | [The Great Wave off Kanagawa · walked into](remakes/012-great-wave) | The Great Wave off Kanagawa (Katsushika Hokusai, c.1831) | 2D → 3D | In review |
 | 013 | [A Thousand Li of Rivers and Mountains · flown into](remakes/013-qianli-jiangshan) | A Thousand Li of Rivers and Mountains (Wang Ximeng, 1113) | 2D → 3D + Leave the frame | In review |

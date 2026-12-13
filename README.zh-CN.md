@@ -17,6 +17,7 @@
 | --- | --- | --- | --- | --- |
 | 000 | [《1984》广告 · 整支重建](remakes/000-rebuilding-1984) · [▶](https://github.com/flowith-ai/rebuilding-1984/raw/main/docs/media/hero.webp) | Apple’s 1984 commercial (1984) | 逐帧复刻 + 换风格 | 已发布 |
 | 001 | [NASA 载人龙飞船对接空间站](remakes/001-iss-dm2-docking) | NASA DM-2 docking (2020) | 逐帧复刻 + 离开原机位 + 电影 → 可玩 | 审核中 |
+| 005 | [Big Buck Bunny · 伸懒腰，然后变成水墨](remakes/005-big-buck-bunny-ink) | Big Buck Bunny (Blender Foundation, 2008) | 3D → 2D + 换风格 | 审核中 |
 | 011 | [《月球旅行记》（1902）· 火箭扎进月亮眼睛](remakes/011-melies-moon) | A Trip to the Moon (Georges Méliès, 1902) | 逐帧复刻 + 离开原机位 | 审核中 |
 | 012 | [《神奈川冲浪里》· 走进浪里](remakes/012-great-wave) | The Great Wave off Kanagawa (Katsushika Hokusai, c.1831) | 2D → 3D | 审核中 |
 | 013 | [《千里江山图》· 飞进画里](remakes/013-qianli-jiangshan) | A Thousand Li of Rivers and Mountains (Wang Ximeng, 1113) | 2D → 3D + 离开原机位 | 审核中 |
