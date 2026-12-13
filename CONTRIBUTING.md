@@ -2,7 +2,11 @@
 
 ## Suggest a shot
 
-Open an issue titled `Remake: <film or game> · <the shot>`. Include the timecode, why the shot is iconic, and the conversion you want (leave the frame, 2D → 3D, 3D → 2D, playable, crossover).
+Use the [Remake this shot](../../issues/new?template=remake-request.yml) form: the work, the timecode, and the conversion you want (leave the frame, 2D → 3D, 3D → 2D, playable, crossover). 👍 the suggestions you want to see; each batch starts from the top of that list.
+
+## Weekly remake
+
+Every Monday we post one shot with a public-domain or Creative Commons reference (NASA, old paintings, open movies). Open an [I'm remaking a shot](../../issues/new?template=good-first-remake.yml) issue to claim it, and send a pull request by Sunday. The best three go into the gallery, credited to you. Issues labelled `good-first-remake` are shots that already have a clean reference and a known path.
 
 ## Add a remake
 
@@ -15,7 +19,7 @@ Open an issue titled `Remake: <film or game> · <the shot>`. Include the timecod
 
 ## Rules for remakes
 
-- No third-party footage, stills, audio or extracted assets in the repository.
+- No third-party footage, stills, audio or extracted assets in the repository. Public-domain and CC footage may appear in a comparison preview, with its credit in `remake.json`.
 - People are stylised figures, never likenesses.
 - The remake matches the reference frame rate and frame count.
 
