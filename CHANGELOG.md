@@ -3,6 +3,7 @@
 ## Unreleased
 
 - `site` builds the gallery website for GitHub Pages: a comparison wall in English and Chinese, with each remake's playable scene copied in.
+- Renders are CC BY 4.0 unless a remake says otherwise; gallery cards show the licence when it differs (CC BY-SA footage keeps CC BY-SA).
 - Issue forms: suggest the next shot, or claim a shot you are remaking.
 - `remake.json` outputs can carry a `preview` web clip and a `poster` still.
 - `source.rights` accepts `cc-by-sa`; renders derived from share-alike footage keep that licence.

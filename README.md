@@ -93,6 +93,6 @@ Remake a shot and open a pull request with a folder in `remakes/` that passes `p
 
 ## Rights
 
-Code is [MIT](LICENSE). Our renders are CC BY 4.0. Films, anime, games, characters, designs and soundtracks belong to their owners. They are not included in this repository and not licensed by it. You bring your own copy of a reference, and it stays on your machine. Each remake is an independent study, unaffiliated with the rights holder. If you hold rights in a work shown here and want something changed or removed, open an issue with the `takedown` label or write to support@flowith.cc. See [NOTICE.md](NOTICE.md).
+Code is [MIT](LICENSE). Our renders are CC BY 4.0, except where a remake's folder says otherwise (renders made from share-alike footage stay CC BY-SA 4.0). Films, anime, games, characters, designs and soundtracks belong to their owners. They are not included in this repository and not licensed by it. You bring your own copy of a reference, and it stays on your machine. Each remake is an independent study, unaffiliated with the rights holder. If you hold rights in a work shown here and want something changed or removed, open an issue with the `takedown` label or write to support@flowith.cc. See [NOTICE.md](NOTICE.md).
 
 Made by [Flowith](https://flowith.io/?utm_source=github&utm_medium=readme&utm_campaign=remake-everything).

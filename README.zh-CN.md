@@ -93,6 +93,6 @@ Agent 会裁出参考片段并测量，先在原机位把最难的那一拍对�
 
 ## 版权
 
-代码采用 [MIT](LICENSE)，我们渲染的画面采用 CC BY 4.0。电影、动画、游戏及其角色、设计和配乐归原权利人所有，本仓库不包含、也不授权这些内容。参考片由你自备，只留在你自己的电脑上。每个重制都是独立研究，与原权利人无关。如果你是这里展示作品的权利人，希望修改或撤下，请开带 `takedown` 标签的 issue，或写信到 support@flowith.cc。见 [NOTICE.md](NOTICE.md)。
+代码采用 [MIT](LICENSE)，我们渲染的画面采用 CC BY 4.0；作品文件夹另有说明的除外（用 CC BY-SA 素材做的渲染沿用 CC BY-SA 4.0）。电影、动画、游戏及其角色、设计和配乐归原权利人所有，本仓库不包含、也不授权这些内容。参考片由你自备，只留在你自己的电脑上。每个重制都是独立研究，与原权利人无关。如果你是这里展示作品的权利人，希望修改或撤下，请开带 `takedown` 标签的 issue，或写信到 support@flowith.cc。见 [NOTICE.md](NOTICE.md)。
 
 由 [Flowith](https://flowith.io/?utm_source=github&utm_medium=readme&utm_campaign=remake-everything&utm_content=zh) 制作。

@@ -523,12 +523,12 @@ SITE_TEXT = {
     "en": {"tag": "Any shot, remade in 3D. Then re-film it, play it, or reuse it.",
            "star": "Star on GitHub", "run": "Remake yours on Flowith", "suggest": "Suggest the next shot",
            "play": "Play", "watch": "Watch", "scene": "Scene file", "remix": "Remix on Flowith", "source": "Folder",
-           "rights": "Code MIT · our renders CC BY 4.0 · films, games and artworks belong to their owners and are not included. "
+           "rights": "Code MIT · our renders CC BY 4.0 unless a remake says otherwise · films, games and artworks belong to their owners and are not included. "
                      "Rights holder? Open an issue with the takedown label or write to support@flowith.cc."},
     "zh": {"tag": "任何镜头，用 3D 重制一遍。然后换机位重拍、玩起来、拿去复用。",
            "star": "GitHub 点星", "run": "在 Flowith 上重制你的", "suggest": "提名下一个镜头",
            "play": "玩", "watch": "看", "scene": "场景文件", "remix": "在 Flowith 做同款", "source": "文件夹",
-           "rights": "代码 MIT · 我们的渲染 CC BY 4.0 · 电影、游戏和画作归原权利人，仓库里不含原片。"
+           "rights": "代码 MIT · 我们的渲染 CC BY 4.0（作品另注的除外）· 电影、游戏和画作归原权利人，仓库里不含原片。"
                      "权利人如需修改或下架，请开带 takedown 标签的 issue，或写信 support@flowith.cc。"},
 }
 REPO_URL = "https://github.com/flowith-ai/remake-everything"
@@ -556,6 +556,17 @@ def _site_media(src, folder, out, name):
         dest = dest.with_suffix(p.suffix.lower())
         shutil.copyfile(p, dest)
     return dest.relative_to(out).as_posix()
+
+
+def _lic_note(d):
+    """' · CC BY-SA 4.0' when a remake's renders are not under the default CC BY 4.0."""
+    lic = (d.get("license") or {}).get("renders", "")
+    if not lic or lic == "CC-BY-4.0":
+        return ""
+    if lic.startswith("CC-") and "-" in lic[3:]:
+        body, ver = lic[3:].rsplit("-", 1)
+        lic = f"CC {body} {ver}"
+    return f" · {lic}"
 
 
 def cmd_site(a):
@@ -610,7 +621,7 @@ def cmd_site(a):
                 btns.append(f'<a href="{e(links["flowith"])}">{T["remix"]}</a>')
             btns.append(f'<a href="{REPO_URL}/tree/main/remakes/{e(folder.name)}">{T["source"]}</a>')
             cards[lang].append(
-                f'<article class="card">{media}<div class="meta"><div class="n">#{e(d["id"])} · {e(d["source"].get("work", ""))}</div>'
+                f'<article class="card">{media}<div class="meta"><div class="n">#{e(d["id"])} · {e(d["source"].get("work", ""))}{e(_lic_note(d))}</div>'
                 f'<div class="t">{e(title)}</div><div>{"".join(f"<span class=tag>{e(c)}</span>" for c in conv)}</div>'
                 f'<div class="h">{e(hook)}</div><div class="links">{"".join(btns)}</div></div></article>')
     utm = "utm_source=github&utm_medium=pages&utm_campaign=remake-everything"
