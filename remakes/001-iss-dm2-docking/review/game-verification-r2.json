@@ -1,0 +1,36 @@
+{
+  "offline": true,
+  "tests": [
+    {
+      "name": "clean",
+      "phase": "docked",
+      "contacts": 0
+    },
+    {
+      "name": "too fast",
+      "phase": "flight",
+      "contacts": 1
+    },
+    {
+      "name": "off center",
+      "phase": "flight",
+      "contacts": 1
+    },
+    {
+      "name": "bad angle",
+      "phase": "flight",
+      "contacts": 1
+    },
+    {
+      "name": "desktop keyboard thrust",
+      "before": 8.68,
+      "after": 8.66
+    },
+    {
+      "name": "mobile touch thrust",
+      "before": 8.68,
+      "after": 8.53
+    }
+  ],
+  "mode": "Chromium WebGL / direct local file / networking disabled / desktop and 390\u00d7844 touch viewport"
+}

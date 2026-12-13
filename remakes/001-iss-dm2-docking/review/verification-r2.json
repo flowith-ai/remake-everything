@@ -1,0 +1,248 @@
+{
+  "ffprobe": "ffprobe version 7.1.5-0+deb13u1 Copyright (c) 2007-2026 the FFmpeg developers",
+  "videos": {
+    "out/shot01-r2.mp4": {
+      "width": 1280,
+      "height": 720,
+      "decodedFrames": 359,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "8a954a695c2431eac35139b3a064c4a4aa3aceb438faf926e3548f0daee4a91b"
+    },
+    "out/passes/shot01-clay-r2.mp4": {
+      "width": 1280,
+      "height": 720,
+      "decodedFrames": 359,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "204cc7d15df16b4c7ed05231faf1c90984d3de08d6e2e0590b9b7790886c7946"
+    },
+    "out/passes/shot01-wire-r2.mp4": {
+      "width": 1280,
+      "height": 720,
+      "decodedFrames": 359,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "12995f1503157a9e0d9364cce54d1257b996d6101d60d68a9881ca2c52e811f4"
+    },
+    "out/compare/shot01-4x5-r2.mp4": {
+      "width": 1080,
+      "height": 1350,
+      "decodedFrames": 359,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "b00bc7a79dd8a3b9802784eecde8837339b0bfdb7b1a1091347beb7798dc02cf"
+    },
+    "out/compare/shot01-9x16-r2.mp4": {
+      "width": 1080,
+      "height": 1920,
+      "decodedFrames": 359,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "34c1483ad289896a4fea0c8071ee5720e426b280458c7264bd4d3ff03bdee27f"
+    },
+    "out/shot02-r2.mp4": {
+      "width": 1280,
+      "height": 720,
+      "decodedFrames": 480,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "f3a0fd930de8d79888eb1660fe293b83340ff9511c4355aad929994e2df3574e"
+    },
+    "out/passes/shot02-clay-r2.mp4": {
+      "width": 1280,
+      "height": 720,
+      "decodedFrames": 480,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "94a54963d28645993b86edbb4438bb7539f2ff596df8ce4b4088ca51836c7a4f"
+    },
+    "out/passes/shot02-wire-r2.mp4": {
+      "width": 1280,
+      "height": 720,
+      "decodedFrames": 480,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "110b5e1d33e7c0f3ee9e2a1ffd53249c46e5d883bdfdd4fe7467cc2bd955b6e0"
+    },
+    "out/compare/shot02-4x5-r2.mp4": {
+      "width": 1080,
+      "height": 1350,
+      "decodedFrames": 480,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "b2db906902f59be9b52403418f3d4f0a3414492e0f5be9067910612c9c8d65cf"
+    },
+    "out/compare/shot02-9x16-r2.mp4": {
+      "width": 1080,
+      "height": 1920,
+      "decodedFrames": 480,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "d82fe9d69a6995528777265490280393d8b65d4c477ff460067ca9e1969f998f"
+    },
+    "out/shot03-r2.mp4": {
+      "width": 1280,
+      "height": 720,
+      "decodedFrames": 359,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "b11cbf930264b4585e7417b29b0cd4e8dd174922ac401b26179ceb459c350b86"
+    },
+    "out/passes/shot03-clay-r2.mp4": {
+      "width": 1280,
+      "height": 720,
+      "decodedFrames": 359,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "8256050e926280fbc4704f5eabfd3391bb9cff29a6da55f9a629c4776aa8fb92"
+    },
+    "out/passes/shot03-wire-r2.mp4": {
+      "width": 1280,
+      "height": 720,
+      "decodedFrames": 359,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "e16e8aab46e857f3aa418d0a28145fd39846f022192c1f4ba493ba1f64a1578f"
+    },
+    "out/compare/shot03-4x5-r2.mp4": {
+      "width": 1080,
+      "height": 1350,
+      "decodedFrames": 359,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "f44c96c6d2535c00103ed3950ab2862d1d6d1baec007ce32ebcf4fb342088c54"
+    },
+    "out/compare/shot03-9x16-r2.mp4": {
+      "width": 1080,
+      "height": 1920,
+      "decodedFrames": 359,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "17279b59fdc5d9eba65eb7eb5f9ff8874bbf920241bc08a8131cab29d3bee138"
+    },
+    "out/shot04-r2.mp4": {
+      "width": 1280,
+      "height": 720,
+      "decodedFrames": 479,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "5b50fe72895fe25841cb3e25aacb9e38a25b127ae5086a542c414f509f61136b"
+    },
+    "out/passes/shot04-clay-r2.mp4": {
+      "width": 1280,
+      "height": 720,
+      "decodedFrames": 479,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "f58c09269b0df8810630144bc41b1d4c9f45fa09a2a25a75ec66a06e58dc4cca"
+    },
+    "out/passes/shot04-wire-r2.mp4": {
+      "width": 1280,
+      "height": 720,
+      "decodedFrames": 479,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "b8673d93a57cbfa230113fb9523fea8a108093c856218b26f6fd8d8a25cbfe05"
+    },
+    "out/compare/shot04-4x5-r2.mp4": {
+      "width": 1080,
+      "height": 1350,
+      "decodedFrames": 479,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "f1798778d2b490c9808c9e5425bc64fd32f89fcf09f5aaf5a39429a25c6a30d4"
+    },
+    "out/compare/shot04-9x16-r2.mp4": {
+      "width": 1080,
+      "height": 1920,
+      "decodedFrames": 479,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "e238b23ed51f4741a4d2432eb1cea9cee816a06f9119911d8339ca7b586e22ec"
+    },
+    "out/dm2-full-r2.mp4": {
+      "width": 1280,
+      "height": 720,
+      "decodedFrames": 1677,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "d71a5c9d2e4f4464f25532692ea6e5fbb67f32b62952c41a8ffddc79828ad654"
+    },
+    "out/dm2-clay-r2.mp4": {
+      "width": 1280,
+      "height": 720,
+      "decodedFrames": 1677,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "85886c892e7a209878970fc3c837ae199911651706f07441502f77f07f36cb46"
+    },
+    "out/dm2-wire-r2.mp4": {
+      "width": 1280,
+      "height": 720,
+      "decodedFrames": 1677,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "4e43121abbb1a2729f0a21b17df683aad48ac3ea879adbf4824f6619feb378c8"
+    },
+    "out/compare/full-4x5-r2.mp4": {
+      "width": 1080,
+      "height": 1350,
+      "decodedFrames": 1677,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "3fd061ca90c54938f6f54fe6646377e918edef8e86058bc9baaa1f267b291cdf"
+    },
+    "out/compare/full-9x16-r2.mp4": {
+      "width": 1080,
+      "height": 1920,
+      "decodedFrames": 1677,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "6e6926edccfd6e8795defe9dff8ea7374ff163232332aeb9f84e6205f36bc3e3"
+    },
+    "out/compare/full-breakdown-r2.mp4": {
+      "width": 1920,
+      "height": 1080,
+      "decodedFrames": 1677,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "dac2e6c2f1017b6ee29a50e9e86966871f1db383234316a22e83ee64e7c4c01d"
+    },
+    "out/leave-the-frame-r2.mp4": {
+      "width": 1280,
+      "height": 720,
+      "decodedFrames": 750,
+      "fps": "60000/1001",
+      "maxPtsErrorSec": 0.0,
+      "audio": false,
+      "sha256": "438930c80dbf976e6cb7ce75146d6d3d4cc46840ebe6ffb966277a67c2477937"
+    }
+  }
+}

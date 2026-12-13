@@ -1,0 +1,12 @@
+import { NodeIO, PropertyType } from '@gltf-transform/core';
+import { ALL_EXTENSIONS } from '@gltf-transform/extensions';
+import { MeshoptEncoder, MeshoptDecoder, MeshoptSimplifier } from 'meshoptimizer';
+import { dedup, join, prune, simplify, weld, meshopt } from '@gltf-transform/functions';
+const [source, target] = process.argv.slice(2);
+await Promise.all([MeshoptEncoder.ready, MeshoptDecoder.ready, MeshoptSimplifier.ready]);
+const io = new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({'meshopt.encoder':MeshoptEncoder,'meshopt.decoder':MeshoptDecoder});
+const doc = await io.read(source);
+await doc.transform(dedup({propertyTypes:[PropertyType.MATERIAL,PropertyType.ACCESSOR]}), join({keepNamed:false}), weld(), simplify({simplifier:MeshoptSimplifier,ratio:.55,error:.0012,lockBorder:true}), prune(), meshopt({encoder:MeshoptEncoder,level:'high'}));
+await io.write(target,doc);
+const r=doc.getRoot();
+console.log('model',r.listMeshes().length,'meshes, roots:',r.listScenes()[0].listChildren().map(x=>x.getName()));

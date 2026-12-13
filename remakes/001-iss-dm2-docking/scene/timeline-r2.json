@@ -1,0 +1,253 @@
+{
+  "fps": "60000/1001",
+  "framesStartAt": 0,
+  "rangeEndInclusive": true,
+  "shots": [
+    {
+      "file": "shot01.mp4",
+      "sha256": "75d8447e7506c4977fecc62f35cd3367e187af19f69e6212eea48eacd27a73b0",
+      "fps": "60000/1001",
+      "frames": 359,
+      "width": 1280,
+      "height": 720,
+      "sourceFrames": [
+        1858,
+        2216
+      ],
+      "sourceTimeApprox": [
+        31,
+        37
+      ],
+      "shot": 1,
+      "beats": [
+        {
+          "frames": [
+            0,
+            119
+          ],
+          "label": "Side silhouette and open nose"
+        },
+        {
+          "frames": [
+            120,
+            239
+          ],
+          "label": "Hold on approach"
+        },
+        {
+          "frames": [
+            240,
+            358
+          ],
+          "label": "Foreground overlap"
+        }
+      ],
+      "fullFrames": [
+        0,
+        358
+      ],
+      "render": "out/shot01-r2.mp4",
+      "passes": {
+        "clay": "out/passes/shot01-clay-r2.mp4",
+        "wire": "out/passes/shot01-wire-r2.mp4"
+      }
+    },
+    {
+      "file": "shot02.mp4",
+      "sha256": "7729004c553af1951027ccc3a0b1a07094fcc150377c28cf3775a23642666144",
+      "fps": "60000/1001",
+      "frames": 480,
+      "width": 1280,
+      "height": 720,
+      "sourceFrames": [
+        14446,
+        14925
+      ],
+      "sourceTimeApprox": [
+        241,
+        249
+      ],
+      "shot": 2,
+      "beats": [
+        {
+          "frames": [
+            0,
+            119
+          ],
+          "label": "Face exposed above clipped hull"
+        },
+        {
+          "frames": [
+            120,
+            239
+          ],
+          "label": "Growing glare"
+        },
+        {
+          "frames": [
+            240,
+            359
+          ],
+          "label": "Steady approach"
+        },
+        {
+          "frames": [
+            360,
+            479
+          ],
+          "label": "Late bloom"
+        }
+      ],
+      "fullFrames": [
+        359,
+        838
+      ],
+      "render": "out/shot02-r2.mp4",
+      "passes": {
+        "clay": "out/passes/shot02-clay-r2.mp4",
+        "wire": "out/passes/shot02-wire-r2.mp4"
+      }
+    },
+    {
+      "file": "shot03.mp4",
+      "sha256": "9352f2ba401c0188a84b7e90fd8c36173b0f2ec2e8210029e3c1f8902d851834",
+      "fps": "60000/1001",
+      "frames": 359,
+      "width": 1280,
+      "height": 720,
+      "sourceFrames": [
+        15704,
+        16062
+      ],
+      "sourceTimeApprox": [
+        262,
+        268
+      ],
+      "shot": 3,
+      "beats": [
+        {
+          "frames": [
+            0,
+            119
+          ],
+          "label": "Dark upper half; bright lower annulus"
+        },
+        {
+          "frames": [
+            120,
+            239
+          ],
+          "label": "Ring grows"
+        },
+        {
+          "frames": [
+            240,
+            358
+          ],
+          "label": "Approach continues"
+        }
+      ],
+      "fullFrames": [
+        839,
+        1197
+      ],
+      "render": "out/shot03-r2.mp4",
+      "passes": {
+        "clay": "out/passes/shot03-clay-r2.mp4",
+        "wire": "out/passes/shot03-wire-r2.mp4"
+      }
+    },
+    {
+      "file": "shot04.mp4",
+      "sha256": "c91a0e809ac115515649bbd0d1196ea5420b5cabd6b0db90fc63fdc35ecc27d6",
+      "fps": "60000/1001",
+      "frames": 479,
+      "width": 1280,
+      "height": 720,
+      "sourceFrames": [
+        20979,
+        21457
+      ],
+      "sourceTimeApprox": [
+        350,
+        358
+      ],
+      "shot": 4,
+      "beats": [
+        {
+          "frames": [
+            0,
+            89
+          ],
+          "label": "Oblique face and early clip"
+        },
+        {
+          "frames": [
+            90,
+            179
+          ],
+          "label": "Ceramic lifts out of shadow"
+        },
+        {
+          "frames": [
+            180,
+            299
+          ],
+          "label": "Foil glints and later occlusion"
+        },
+        {
+          "frames": [
+            300,
+            419
+          ],
+          "label": "Ring drifts right and down"
+        },
+        {
+          "frames": [
+            420,
+            478
+          ],
+          "label": "Final crop"
+        }
+      ],
+      "fullFrames": [
+        1198,
+        1676
+      ],
+      "render": "out/shot04-r2.mp4",
+      "passes": {
+        "clay": "out/passes/shot04-clay-r2.mp4",
+        "wire": "out/passes/shot04-wire-r2.mp4"
+      }
+    }
+  ],
+  "fullFrames": 1677,
+  "fullSeconds": 27.97795,
+  "orbit": {
+    "frames": 750,
+    "seconds": 12.5125,
+    "render": "out/leave-the-frame-r2.mp4",
+    "camera": "cam_leave_frame",
+    "timing": "Single 175° fly-around after a pullback from the final estimated Shot 04 camera pose."
+  },
+  "reveal": {
+    "aspect": "16:9",
+    "wipesSec": [
+      [
+        2.0,
+        1.45,
+        "original to rebuild"
+      ],
+      [
+        10.75,
+        1.4,
+        "rebuild to clay"
+      ],
+      [
+        19.35,
+        1.4,
+        "clay to wireframe"
+      ]
+    ]
+  }
+}

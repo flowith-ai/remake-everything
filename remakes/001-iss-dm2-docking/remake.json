@@ -1,0 +1,106 @@
+{
+  "schema": "remake-everything/0.1",
+  "id": "001",
+  "slug": "iss-dm2-docking",
+  "status": "in-review",
+  "title": {
+    "en": "NASA Crew Dragon docks with the ISS",
+    "zh": "NASA 载人龙飞船对接空间站"
+  },
+  "hook": {
+    "en": "Four real NASA shots rebuilt frame for frame, then the camera leaves for an orbit over Earth, and you dock it yourself in the browser.",
+    "zh": "四个 NASA 实拍镜头逐帧重建，然后镜头离开原机位绕地球一圈，最后你自己在浏览器里把它对接上。"
+  },
+  "source": {
+    "work": "NASA DM-2 docking (2020)",
+    "kind": "archive",
+    "owner": "NASA / JSC (public domain)",
+    "shot": "Four exterior views of Crew Dragon Endeavour approaching and docking with the ISS on 31 May 2020: side view, head-on through sun glare, centreline, final metres",
+    "timecode": {
+      "start": "00:00:31.000",
+      "end": "00:05:58.000"
+    },
+    "rights": "public-domain",
+    "referenceInRepo": false,
+    "fps": "60000/1001",
+    "frames": 1677,
+    "width": 1280,
+    "height": 720,
+    "sha256": ""
+  },
+  "conversion": {
+    "kind": "faithful",
+    "also": [
+      "film-to-game"
+    ],
+    "note": {
+      "en": "After the four matched shots, one continuous 12.5-second move pulls back from the docking port and travels 175° around the station over Earth. Soft Capture, an offline Three.js docking trainer, uses the same Dragon.",
+      "zh": "四个逐帧对上的镜头之后，一个 12.5 秒的连续镜头从对接口退出来，绕空间站转 175°，下面是地球。Soft Capture 是同一艘龙飞船做的离线对接小游戏（Three.js）。"
+    }
+  },
+  "engines": [
+    "blender",
+    "web"
+  ],
+  "models": [
+    {
+      "name": "GPT-6.3 Astra",
+      "via": "Codex on Flowith",
+      "effort": "max"
+    }
+  ],
+  "outputs": {
+    "remake": "",
+    "compare": "",
+    "breakdown": "",
+    "play": "play/index.html",
+    "scene": "scene/scene-r2.glb",
+    "template": "",
+    "preview": "media/preview.mp4",
+    "poster": "media/poster.jpg"
+  },
+  "evidence": {
+    "ssimMean": null,
+    "observed": [
+      "camera framing and approach timing per shot",
+      "the red docking-ring arc and dark ports",
+      "sun position and hard shadow direction"
+    ],
+    "fitted": [
+      "Dragon outline landmarks per shot (shot 1: 6.2 px RMS on frame 0)",
+      "inner docking ring arc (shot 4: 13.1 px RMS)"
+    ],
+    "inferred": [
+      "hidden hull and station hardware",
+      "the instant of soft capture (the footage does not show it)",
+      "the orbit move after the last shot"
+    ]
+  },
+  "links": {
+    "flowith": "",
+    "x": "",
+    "release": ""
+  },
+  "credits": [
+    {
+      "name": "NASA / Johnson Space Center",
+      "role": "reference footage (public domain)",
+      "url": "https://images.nasa.gov/details/jsc2020m000166_DM-2_Docking_200531"
+    },
+    {
+      "name": "NASA Blue Marble Next Generation",
+      "role": "Earth maps",
+      "url": "https://visibleearth.nasa.gov/collection/1484/blue-marble"
+    },
+    {
+      "name": "NASA Science · International Space Station 3D model",
+      "role": "wide station in the orbit shot",
+      "url": "https://science.nasa.gov/resource/international-space-station-3d-model/"
+    }
+  ],
+  "license": {
+    "code": "MIT",
+    "renders": "CC-BY-4.0",
+    "thirdParty": "NASA footage is public domain and is not stored in this folder. No NASA or SpaceX logos, flags or lettering appear in the remake, and no endorsement is implied."
+  }
+}
