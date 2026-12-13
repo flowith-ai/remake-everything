@@ -1,0 +1,88 @@
+{
+  "schema": "remake-everything/0.1",
+  "id": "009",
+  "slug": "yoshitoshi-son-goku",
+  "status": "in-review",
+  "title": {
+    "en": "Yoshitoshi's Son Goku and the Jade Rabbit · walked around",
+    "zh": "芳年《玉兔 孙悟空》· 绕到孙悟空侧面"
+  },
+  "hook": {
+    "en": "An 1889 woodblock print of the Monkey King under the moon. The camera leaves the print and circles him 171°, and he stays a woodblock print the whole way.",
+    "zh": "1889 年的浮世绘：月下的孙悟空和玉兔。镜头离开原画绕他转了 171°，一路都还是木版画。"
+  },
+  "source": {
+    "work": "Jade Rabbit: Sun Wukong (Tsukioka Yoshitoshi, 1889)",
+    "kind": "archive",
+    "owner": "Public domain (Minneapolis Institute of Art)",
+    "shot": "The whole print",
+    "timecode": {
+      "start": "00:00:00.000",
+      "end": "00:00:00.000"
+    },
+    "rights": "public-domain",
+    "referenceInRepo": false,
+    "fps": "24/1",
+    "frames": 1,
+    "width": 3465,
+    "height": 4954,
+    "sha256": ""
+  },
+  "conversion": {
+    "kind": "2d-to-3d",
+    "also": [
+      "leave-frame"
+    ],
+    "note": {
+      "en": "The opening and closing hold the scan itself. In between, a modelled Son Goku in flat woodblock colour and outline is circled 171° with the jade rabbit beside him.",
+      "zh": "开头和结尾停在原画扫描本身。中间是按原画建模的孙悟空，平涂加描线，镜头绕他转 171°，玉兔在旁边。"
+    }
+  },
+  "engines": [
+    "blender"
+  ],
+  "models": [
+    {
+      "name": "GPT-6.3 Astra",
+      "via": "Codex on Flowith",
+      "effort": "max"
+    }
+  ],
+  "outputs": {
+    "remake": "",
+    "compare": "",
+    "breakdown": "",
+    "play": "",
+    "scene": "",
+    "template": "",
+    "preview": "media/preview.mp4",
+    "poster": "media/poster.jpg"
+  },
+  "evidence": {
+    "ssimMean": null,
+    "observed": [
+      "the figure's pose, staff, robe pattern, the moon and the rabbit"
+    ],
+    "fitted": [],
+    "inferred": [
+      "the figure's sides and back, the rabbit in 3D"
+    ]
+  },
+  "links": {
+    "flowith": "",
+    "x": "",
+    "release": ""
+  },
+  "credits": [
+    {
+      "name": "Tsukioka Yoshitoshi",
+      "role": "Jade Rabbit: Sun Wukong, One Hundred Aspects of the Moon (1889), Minneapolis Institute of Art 2017.106.171, public domain",
+      "url": "https://collections.artsmia.org/art/127903"
+    }
+  ],
+  "license": {
+    "code": "MIT",
+    "renders": "CC-BY-4.0",
+    "thirdParty": "The print is public domain. The figure is designed from this print only, not from any game or animation."
+  }
+}
