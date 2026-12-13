@@ -1,0 +1,91 @@
+{
+  "schema": "remake-everything/0.1",
+  "id": "013",
+  "slug": "qianli-jiangshan",
+  "status": "in-review",
+  "title": {
+    "en": "A Thousand Li of Rivers and Mountains · flown into",
+    "zh": "《千里江山图》· 飞进画里"
+  },
+  "hook": {
+    "en": "A 900-year-old Song dynasty scroll, rebuilt in 3D until the two can't be told apart. Then the camera flies along the river and under the bridge pavilion.",
+    "zh": "九百年前的宋代长卷，用 3D 重建到上下分不出。然后镜头贴着江面飞，从桥亭底下穿过去。"
+  },
+  "source": {
+    "work": "A Thousand Li of Rivers and Mountains (Wang Ximeng, 1113)",
+    "kind": "archive",
+    "owner": "Public domain",
+    "shot": "The central peaks and the long-bridge section of the scroll",
+    "timecode": {
+      "start": "00:00:00.000",
+      "end": "00:00:00.000"
+    },
+    "rights": "public-domain",
+    "referenceInRepo": false,
+    "fps": "24/1",
+    "frames": 1,
+    "width": 0,
+    "height": 0,
+    "sha256": ""
+  },
+  "conversion": {
+    "kind": "2d-to-3d",
+    "also": [
+      "leave-frame"
+    ],
+    "note": {
+      "en": "From the matched central peaks the camera skims the river, passes through ink-wash mist and goes under the bridge pavilion, then the mountains fold back onto the long-bridge section of the scroll.",
+      "zh": "从对上的主峰出发，镜头贴着江面飞，穿过水墨薄雾，从桥亭底下钻过去，最后山水收回长桥那段原卷。"
+    }
+  },
+  "engines": [
+    "blender"
+  ],
+  "models": [
+    {
+      "name": "GPT-6.3 Astra",
+      "via": "Codex on Flowith",
+      "effort": "max"
+    }
+  ],
+  "outputs": {
+    "remake": "",
+    "compare": "",
+    "breakdown": "",
+    "play": "",
+    "scene": "",
+    "template": "",
+    "preview": "media/preview.mp4",
+    "poster": "media/poster.jpg"
+  },
+  "evidence": {
+    "ssimMean": null,
+    "observed": [
+      "the central peak's profile, mineral blue-green and ochre foot",
+      "the bridge deck slope, trestles and pavilion roof"
+    ],
+    "fitted": [
+      "the registered first frame (mean difference 1.98/255 per channel)"
+    ],
+    "inferred": [
+      "the back slopes, shorelines and the space under the bridge"
+    ]
+  },
+  "links": {
+    "flowith": "",
+    "x": "",
+    "release": ""
+  },
+  "credits": [
+    {
+      "name": "Wang Ximeng",
+      "role": "original scroll (1113, Palace Museum, public domain)",
+      "url": "https://commons.wikimedia.org/wiki/Category:A_Thousand_Li_of_Rivers_and_Mountains"
+    }
+  ],
+  "license": {
+    "code": "MIT",
+    "renders": "CC-BY-4.0",
+    "thirdParty": "The scroll is public domain; its scan is used as texture in the remake."
+  }
+}

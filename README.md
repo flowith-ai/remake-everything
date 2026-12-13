@@ -19,6 +19,7 @@ Give your coding agent a clip from a film, an anime or a game. It rebuilds the s
 | 001 | [NASA Crew Dragon docks with the ISS](remakes/001-iss-dm2-docking) | NASA DM-2 docking (2020) | Shot for shot + Leave the frame + Film → playable | In review |
 | 011 | [A Trip to the Moon (1902) · the rocket in the eye](remakes/011-melies-moon) | A Trip to the Moon (Georges Méliès, 1902) | Shot for shot + Leave the frame | In review |
 | 012 | [The Great Wave off Kanagawa · walked into](remakes/012-great-wave) | The Great Wave off Kanagawa (Katsushika Hokusai, c.1831) | 2D → 3D | In review |
+| 013 | [A Thousand Li of Rivers and Mountains · flown into](remakes/013-qianli-jiangshan) | A Thousand Li of Rivers and Mountains (Wang Ximeng, 1113) | 2D → 3D + Leave the frame | In review |
 <!-- gallery:end -->
 
 New remakes land in batches. Watch the repository to see each one, and [tell us which shot to remake next](../../issues/new?labels=suggestion&title=Remake%3A%20).

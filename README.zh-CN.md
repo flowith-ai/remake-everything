@@ -19,6 +19,7 @@
 | 001 | [NASA 载人龙飞船对接空间站](remakes/001-iss-dm2-docking) | NASA DM-2 docking (2020) | 逐帧复刻 + 离开原机位 + 电影 → 可玩 | 审核中 |
 | 011 | [《月球旅行记》（1902）· 火箭扎进月亮眼睛](remakes/011-melies-moon) | A Trip to the Moon (Georges Méliès, 1902) | 逐帧复刻 + 离开原机位 | 审核中 |
 | 012 | [《神奈川冲浪里》· 走进浪里](remakes/012-great-wave) | The Great Wave off Kanagawa (Katsushika Hokusai, c.1831) | 2D → 3D | 审核中 |
+| 013 | [《千里江山图》· 飞进画里](remakes/013-qianli-jiangshan) | A Thousand Li of Rivers and Mountains (Wang Ximeng, 1113) | 2D → 3D + 离开原机位 | 审核中 |
 <!-- gallery:end -->
 
 新作品一批一批上。点 Watch 可以第一时间看到，也可以[告诉我们下一个重制哪个镜头](../../issues/new?labels=suggestion&title=Remake%3A%20)。
