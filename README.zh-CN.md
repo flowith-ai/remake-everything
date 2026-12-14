@@ -6,7 +6,7 @@
 
 <sub>[English](README.md) · **简体中文**</sub>
 
-<p align="center"><img src="docs/media/wall.webp" alt="上面原作，下面 3D 重制：神奈川冲浪里、月球旅行记、NEOWISE 彗星、皮拉内西《监狱幻想》、千里江山图、NASA 龙飞船对接" width="100%"></p>
+<p align="center"><img src="docs/media/wall.webp" alt="上面原作，下面 3D 重制：NEOWISE 彗星、月球旅行记、牛奶皇冠、皮拉内西《监狱幻想》、好奇号火星沙丘、北斋的浪流进千里江山图" width="100%"></p>
 
 <p align="center"><b><a href="https://flowith-ai.github.io/remake-everything/zh.html">▶ 看画廊</a></b> · <b><a href="#让你的-agent-重制一个镜头">装 Skill</a></b> · <b><a href="https://flowith.io/?utm_source=github&utm_medium=readme&utm_campaign=remake-everything&utm_content=hero_zh">在 Flowith 上重制你的</a></b></p>
 
@@ -16,19 +16,19 @@
 | # | 重制 | 原作 | 转换 | 状态 |
 | --- | --- | --- | --- | --- |
 | 000 | [《1984》广告 · 整支重建](remakes/000-rebuilding-1984) · [▶](https://github.com/flowith-ai/rebuilding-1984/raw/main/docs/media/hero.webp) | Apple’s 1984 commercial (1984) | 逐帧复刻 + 换风格 | 已发布 |
-| 001 | [NASA 载人龙飞船对接空间站](remakes/001-iss-dm2-docking) | NASA DM-2 docking (2020) | 逐帧复刻 + 离开原机位 + 电影 → 可玩 | 审核中 |
-| 003 | [北斋的浪，一口气流进《千里江山图》](remakes/003-wave-to-mountains) | The Great Wave off Kanagawa (Katsushika Hokusai, c.1831) → A Thousand Li of Rivers and Mountains (Wang Ximeng, 1113) | 跨作品衔接 + 2D → 3D | 审核中 |
-| 004 | [好奇号在 Dingo Gap · 飞过火星沙丘](remakes/004-mars-dunes) | Curiosity's view of the dune at Dingo Gap (NASA PIA17944, 2014) | 2D → 3D + 离开原机位 | 审核中 |
-| 005 | [Big Buck Bunny · 伸懒腰，然后变成水墨](remakes/005-big-buck-bunny-ink) | Big Buck Bunny (Blender Foundation, 2008) | 3D → 2D + 换风格 | 审核中 |
-| 006 | [皮拉内西《监狱幻想》· 飞进不可能的建筑](remakes/006-piranesi-prisons) | The Drawbridge, Carceri d'invenzione VII (Giovanni Battista Piranesi, 1761) | 2D → 3D + 离开原机位 | 审核中 |
-| 008 | [一滴牛奶的皇冠 · 0.15 秒，冻住，绕一圈](remakes/008-milk-crown) | Milk crown HighSpeedPhoto (Phonon.b, 2019) | 离开原机位 + 逐帧复刻 | 审核中 |
-| 009 | [芳年《玉兔 孙悟空》· 绕到孙悟空侧面](remakes/009-yoshitoshi-son-goku) | Jade Rabbit: Sun Wukong (Tsukioka Yoshitoshi, 1889) | 2D → 3D + 离开原机位 | 审核中 |
-| 010 | [NEOWISE 彗星 · 从湖边飞过去](remakes/010-neowise-comet) | Comet NEOWISE over Lake Mead (NPS photo, 2020) | 2D → 3D + 离开原机位 | 审核中 |
-| 011 | [《月球旅行记》（1902）· 火箭扎进月亮眼睛](remakes/011-melies-moon) | A Trip to the Moon (Georges Méliès, 1902) | 逐帧复刻 + 离开原机位 | 审核中 |
-| 012 | [《神奈川冲浪里》· 走进浪里](remakes/012-great-wave) | The Great Wave off Kanagawa (Katsushika Hokusai, c.1831) | 2D → 3D | 审核中 |
-| 013 | [《千里江山图》· 飞进画里](remakes/013-qianli-jiangshan) | A Thousand Li of Rivers and Mountains (Wang Ximeng, 1113) | 2D → 3D + 离开原机位 | 审核中 |
-| 015 | [谁手机里的一段都行 · 窝里的猫](remakes/015-phone-cat) | Housecat Grooming Itself (Thebombzen, 2016) | 逐帧复刻 + 离开原机位 | 审核中 |
-| 017 | [广重《大桥安宅骤雨》· 走进那场雨](remakes/017-hiroshige-sudden-shower) | Sudden Shower over Shin-Ōhashi Bridge and Atake (Utagawa Hiroshige, 1857) | 2D → 3D + 离开原机位 | 审核中 |
+| 001 | [NASA 载人龙飞船对接空间站](remakes/001-iss-dm2-docking) | NASA DM-2 docking (2020) | 逐帧复刻 + 离开原机位 + 电影 → 可玩 | 已发布 |
+| 003 | [北斋的浪，一口气流进《千里江山图》](remakes/003-wave-to-mountains) | The Great Wave off Kanagawa (Katsushika Hokusai, c.1831) → A Thousand Li of Rivers and Mountains (Wang Ximeng, 1113) | 跨作品衔接 + 2D → 3D | 已发布 |
+| 004 | [好奇号在 Dingo Gap · 飞过火星沙丘](remakes/004-mars-dunes) | Curiosity's view of the dune at Dingo Gap (NASA PIA17944, 2014) | 2D → 3D + 离开原机位 | 已发布 |
+| 005 | [Big Buck Bunny · 伸懒腰，然后变成水墨](remakes/005-big-buck-bunny-ink) | Big Buck Bunny (Blender Foundation, 2008) | 3D → 2D + 换风格 | 已发布 |
+| 006 | [皮拉内西《监狱幻想》· 飞进不可能的建筑](remakes/006-piranesi-prisons) | The Drawbridge, Carceri d'invenzione VII (Giovanni Battista Piranesi, 1761) | 2D → 3D + 离开原机位 | 已发布 |
+| 008 | [一滴牛奶的皇冠 · 0.15 秒，冻住，绕一圈](remakes/008-milk-crown) | Milk crown HighSpeedPhoto (Phonon.b, 2019) | 离开原机位 + 逐帧复刻 | 已发布 |
+| 009 | [芳年《玉兔 孙悟空》· 绕到孙悟空侧面](remakes/009-yoshitoshi-son-goku) | Jade Rabbit: Sun Wukong (Tsukioka Yoshitoshi, 1889) | 2D → 3D + 离开原机位 | 已发布 |
+| 010 | [NEOWISE 彗星 · 从湖边飞过去](remakes/010-neowise-comet) | Comet NEOWISE over Lake Mead (NPS photo, 2020) | 2D → 3D + 离开原机位 | 已发布 |
+| 011 | [《月球旅行记》（1902）· 火箭扎进月亮眼睛](remakes/011-melies-moon) | A Trip to the Moon (Georges Méliès, 1902) | 逐帧复刻 + 离开原机位 | 已发布 |
+| 012 | [《神奈川冲浪里》· 走进浪里](remakes/012-great-wave) | The Great Wave off Kanagawa (Katsushika Hokusai, c.1831) | 2D → 3D | 已发布 |
+| 013 | [《千里江山图》· 飞进画里](remakes/013-qianli-jiangshan) | A Thousand Li of Rivers and Mountains (Wang Ximeng, 1113) | 2D → 3D + 离开原机位 | 已发布 |
+| 015 | [谁手机里的一段都行 · 窝里的猫](remakes/015-phone-cat) | Housecat Grooming Itself (Thebombzen, 2016) | 逐帧复刻 + 离开原机位 | 已发布 |
+| 017 | [广重《大桥安宅骤雨》· 走进那场雨](remakes/017-hiroshige-sudden-shower) | Sudden Shower over Shin-Ōhashi Bridge and Atake (Utagawa Hiroshige, 1857) | 2D → 3D + 离开原机位 | 已发布 |
 <!-- gallery:end -->
 
 新作品一批一批上。点 Watch 可以第一时间看到，也可以[告诉我们下一个重制哪个镜头](../../issues/new?labels=suggestion&title=Remake%3A%20)。
